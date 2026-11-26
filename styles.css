@@ -124,6 +124,7 @@ button {
   display: inline-flex;
   align-items: center;
   transform: translateX(-6px);
+  text-decoration: none;
 }
 
 .brand img {
@@ -133,6 +134,16 @@ button {
   object-fit: unset;
   object-position: left center;
   display: block;
+}
+
+.brand-tagline {
+  margin-left: 32px;
+  color: rgba(0, 0, 0, 0.25);
+  font-family: "Prompt Medium Embedded", "Prompt", sans-serif;
+  font-size: 15pt;
+  line-height: 1;
+  font-weight: 500;
+  white-space: nowrap;
 }
 
 .top-actions {
@@ -383,11 +394,19 @@ button {
 }
 
 .menu-strip {
-  display: grid;
-  grid-template-columns: 110px repeat(4, minmax(0, 1fr));
-  gap: 12px;
+  display: flex;
+  gap: 24px;
   align-items: center;
   margin-bottom: 16px;
+}
+
+.menu-strip .menu-pill:nth-child(2) {
+  margin-left: auto;
+  transform: translateX(-20%);
+}
+
+.menu-strip .menu-pill:last-child {
+  margin-right: auto;
 }
 
 .menu-pill,
@@ -402,7 +421,7 @@ button {
 
 .menu-pill {
   height: 34px;
-  padding: 0 16px;
+  padding: 0 26px;
   font-family: "Prompt Medium Embedded", "Prompt", sans-serif;
   font-size: 13.86px;
   font-weight: 500 !important;
@@ -410,7 +429,7 @@ button {
 }
 
 .menu-pill.plain {
-  justify-self: start;
+  flex: 0 0 110px;
   padding-left: 0;
 }
 
@@ -581,6 +600,16 @@ button {
   margin: 72px auto 0;
 }
 
+.usage-restriction {
+  width: auto;
+  margin: 9px 46px 0;
+  color: #858a93;
+  font-size: 10pt;
+  line-height: 1.45;
+  font-weight: 400;
+  text-align: right;
+}
+
 .home-section {
   margin-bottom: 86px;
 }
@@ -594,7 +623,8 @@ button {
   font-weight: 800;
 }
 
-.asset-overview h2 {
+.asset-overview h2,
+.corporate-library-overview h2 {
   margin-bottom: 28px;
 }
 
@@ -658,6 +688,33 @@ button {
   transform: none;
   border-radius: 0;
   mix-blend-mode: multiply;
+}
+
+.home-asset-card-fixed-large img {
+  width: 94px;
+  height: 84px;
+  margin-right: 6px;
+}
+
+.pdf-preview-stage {
+  min-height: 680px;
+  padding: 0;
+  overflow: hidden;
+  background: #f3f4f6;
+}
+
+.pdf-preview-stage object {
+  display: block;
+  width: 100%;
+  height: min(76vh, 860px);
+  min-height: 680px;
+  border: 0;
+}
+
+.pdf-preview-stage object img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .home-empty {
@@ -2194,6 +2251,11 @@ button {
     padding: 0 24px;
   }
 
+  .usage-restriction {
+    margin-right: 24px;
+    margin-left: 24px;
+  }
+
   .home-pdio-mark {
     left: -70px;
   }
@@ -2312,6 +2374,16 @@ button {
     transform: translateX(-10px);
   }
 
+  .brand-tagline {
+    margin-left: 20px;
+    font-size: 15pt;
+  }
+
+  .usage-restriction {
+    margin-right: 14px;
+    margin-left: 14px;
+  }
+
   .top-actions {
     width: 100%;
     flex-wrap: wrap;
@@ -2347,7 +2419,18 @@ button {
     justify-content: center;
   }
 
+  .menu-strip .menu-pill:nth-child(2),
+  .menu-strip .menu-pill:last-child {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .menu-strip .menu-pill:nth-child(2) {
+    transform: none;
+  }
+
   .menu-pill.plain {
+    flex: 0 0 auto;
     padding-left: 18px;
   }
 
@@ -2439,6 +2522,15 @@ button {
   .logo-preview-stage {
     min-height: 330px;
     padding: 24px;
+  }
+
+  .pdf-preview-stage,
+  .pdf-preview-stage object {
+    min-height: 480px;
+  }
+
+  .pdf-preview-stage {
+    padding: 0;
   }
 
   .browse-collections-head {

@@ -1,8 +1,10 @@
 const mainMenus = [
   { id: "main", en: "Main Menu", th: "เมนูหลัก" },
-  { id: "business", en: "Business", th: "ธุรกิจ" },
-  { id: "internal", en: "Internal Communication", th: "การสื่อสารภายใน" },
-  { id: "industrial", en: "Industrial Operation", th: "ปฏิบัติการอุตสาหกรรม" },
+  {
+    id: "business",
+    en: "CREATIVE TEMPLATE COLLECTION",
+    th: "ศูนย์รวมเทมเพลตและไอเดียที่สร้างสรรค์สำหรับคุณ",
+  },
   { id: "corporate", en: "Corporate Library", th: "ห้องสมุดองค์กร" },
 ];
 
@@ -20,17 +22,15 @@ const corporateSubMenus = [
   { id: "brandIdentity", en: "Brand & Identity", th: "แบรนด์และอัตลักษณ์องค์กร" },
   { id: "corporatePhotos", en: "Corporate Photos", th: "ภาพถ่ายองค์กร" },
   { id: "productBusiness", en: "Product & Business", th: "สินค้าและธุรกิจ" },
-  { id: "marketingMaterials", en: "Awards and Standards", th: "รางวัลและมาตรฐาน" },
-  { id: "eventsActivities", en: "Events & Activities", th: "ภาพกิจกรรมและงานองค์กร" },
+  { id: "marketingMaterials", en: "Awards and Standards", th: "รางวัลและมาตรฐานภาพ" },
   { id: "boardExecutives", en: "Board & Executive Photos", th: "ภาพคณะกรรมการและผู้บริหาร" },
+  { id: "ciPresentations", en: "CI Presentation for logo", th: "CI สำหรับโลโก้องค์กร" },
   { id: "madeWithUs", en: "Made with Us", th: "สร้างไปกับพวกเรา" },
 ];
 
 const subMenuSets = {
   main: templateSubMenus,
   business: templateSubMenus,
-  internal: templateSubMenus,
-  industrial: templateSubMenus,
   corporate: corporateSubMenus,
 };
 
@@ -50,6 +50,7 @@ const copy = {
     browseTitle: "Explore beautiful templates, free for every project.",
     overview: "All Template Categories",
     noResults: "No templates match this search.",
+    corporateLibraryTitle: "Corporate Library",
     assetOverviewTitle: "Template assets for every project",
     visualGalleryTitle: "Explore high quality AI visual templates curated for every team.",
     loadMore: "Explore more templates",
@@ -62,7 +63,7 @@ const copy = {
     curatedByTitle: "Curated collections",
     allCollectionsTitle: "Curated collections",
     allCollectionsBy: "by INFINA",
-    backToBusiness: "Back to Business",
+    backToBusiness: "Back to Creative Template Collection",
     ctaOneTitle: "Browse ready-made templates",
     ctaOneText: "Start from curated visuals for presentations, internal updates, and operations.",
     ctaOneButton: "See all templates",
@@ -101,6 +102,7 @@ const copy = {
     browseTitle: "รวมเทมเพลตสวย ๆ พร้อมคุณภาพและความละเอียดสูง ให้ทีมเลือกใช้ฟรี",
     overview: "รวมทุกหมวดเทมเพลต",
     noResults: "ไม่พบเทมเพลตที่ตรงกับคำค้นหา",
+    corporateLibraryTitle: "ห้องสมุดองค์กร",
     assetOverviewTitle: "แอสเซ็ตเทมเพลตสำหรับทุกโปรเจกต์",
     visualGalleryTitle: "รวมเทมเพลตคุณภาพสูงที่คัดมาให้ทีมเลือกใช้ได้ทันที",
     loadMore: "ดูเทมเพลตเพิ่มเติม",
@@ -113,7 +115,7 @@ const copy = {
     curatedByTitle: "คอลเลกชันที่คัดสรรโดยทีม",
     allCollectionsTitle: "คอลเลกชันที่ผ่านการคัดสรร",
     allCollectionsBy: "โดย INFINA",
-    backToBusiness: "กลับไปหน้า Business",
+    backToBusiness: "กลับไปหน้าศูนย์รวมเทมเพลตและไอเดียที่สร้างสรรค์สำหรับคุณ",
     ctaOneTitle: "ดูเทมเพลตพร้อมใช้งาน",
     ctaOneText: "เริ่มจากภาพที่คัดไว้สำหรับพรีเซนเทชัน ข่าวสารภายใน และงานปฏิบัติการ",
     ctaOneButton: "ดูเทมเพลตทั้งหมด",
@@ -151,7 +153,6 @@ const templateNames = {
   corporatePhotos: ["Leadership Portrait", "Office Culture", "Team Workspace", "Factory Visit"],
   productBusiness: ["Product Launch", "Business Profile", "Service Overview", "Sales Kit"],
   marketingMaterials: ["Campaign Visual", "Social Banner", "Brochure Layout", "Event Poster"],
-  eventsActivities: ["Town Hall", "Workshop", "CSR Activity", "Company Celebration"],
   boardExecutives: ["Board Portrait", "Executive Portrait", "Leadership Group", "Management Profile"],
 };
 
@@ -167,7 +168,6 @@ const templateNamesTh = {
   corporatePhotos: ["ภาพผู้บริหาร", "วัฒนธรรมองค์กร", "พื้นที่ทำงานทีม", "ภาพเยี่ยมชมโรงงาน"],
   productBusiness: ["เปิดตัวสินค้า", "โปรไฟล์ธุรกิจ", "ภาพรวมบริการ", "ชุดขายงาน"],
   marketingMaterials: ["ภาพแคมเปญ", "แบนเนอร์โซเชียล", "โบรชัวร์", "โปสเตอร์อีเวนต์"],
-  eventsActivities: ["ทาวน์ฮอลล์", "เวิร์กช็อป", "กิจกรรม CSR", "งานเฉลิมฉลองบริษัท"],
   boardExecutives: ["ภาพคณะกรรมการ", "ภาพผู้บริหาร", "ภาพทีมผู้นำ", "โปรไฟล์ผู้บริหาร"],
 };
 
@@ -209,13 +209,21 @@ const homeAssets = [
   { sub: "newsletter", image: "./template-05.jpg" },
   { sub: "wallpaper", image: "./wallpaper-tech-01.jpg" },
   { sub: "gimmick", image: "./template-08.jpg" },
+];
+
+const corporateHomeAssets = [
+  { sub: "brandIdentity", image: "./tks-corporate-library-mark.png", fixedPreview: true },
+  { sub: "corporatePhotos", image: "./corporate-photo-tks-building-01.jpg" },
+  { sub: "productBusiness", image: "./product-business-01.png" },
+  { sub: "marketingMaterials", image: "./awards-standards-01.jpg" },
   {
-    main: "corporate",
-    sub: "brandIdentity",
-    image: "./tks-corporate-library-mark.png",
-    aggregateCorporate: true,
+    sub: "boardExecutives",
+    image: "./board-menu-silhouette.png",
     fixedPreview: true,
+    largeFixedPreview: true,
   },
+  { sub: "ciPresentations", image: "./siampress-ci-logo.png" },
+  { sub: "madeWithUs", image: "./made-with-us-01.jpg" },
 ];
 
 const masonryItems = [
@@ -238,9 +246,9 @@ const collections = [
   { en: "Travel", th: "Travel", count: 119, image: "./collection-icon-05-travel.png" },
   { en: "Wild Animals", th: "Wild Animals", count: 185, image: "./collection-icon-06-wild-animals.png" },
   { en: "Sports", th: "Sports", count: 142, image: "./collection-icon-07-sports.png" },
-  { en: "Father's Day", th: "Father's Day", count: 100, image: "./collection-icon-08-fathers-day.png" },
-  { en: "Prompt Cards", th: "Prompt Cards", count: 98, image: "./collection-icon-09-prompt-cards.png" },
-  { en: "World Day", th: "World Day", count: 193, image: "./collection-icon-10-world-day.png" },
+  { en: "Infographic", th: "อินโฟกราฟิก", sub: "infographic", image: "./template-04.jpg", randomFromCategory: true },
+  { en: "Timeline & Roadmap", th: "ไทม์ไลน์และโรดแมป", sub: "timeline", image: "./template-03.jpg", randomFromCategory: true },
+  { en: "Presentation Cover", th: "หน้าปกพรีเซ้น", sub: "cover", image: "./template-02.jpg", randomFromCategory: true },
   { en: "Ocean", th: "Ocean", count: 120, image: "./collection-icon-11-ocean.png" },
   { en: "Lifestyle", th: "Lifestyle", count: 162, image: "./collection-icon-12-lifestyle.png" },
 ];
@@ -2791,6 +2799,42 @@ const boardExecutiveTemplates = [
   },
 ];
 
+const ciPresentationTemplates = [
+  {
+    id: "ci-presentation-siampress",
+    code: "CI-PDF-001",
+    titleEn: "Siampress Corporate Identity Guideline",
+    titleTh: "คู่มืออัตลักษณ์องค์กร Siampress",
+    image: "./siampress-ci-logo.png",
+    fileName: "siampress-ci-logo.pdf",
+    downloadUrl: "./siampress-ci-logo.pdf",
+    mediaType: "pdf",
+    pageCount: 15,
+  },
+  {
+    id: "ci-presentation-marvel-pack",
+    code: "CI-PDF-002",
+    titleEn: "MARVEL PACK Corporate Identity Guideline",
+    titleTh: "คู่มืออัตลักษณ์องค์กร MARVEL PACK",
+    image: "./marvel-pack-ci.png",
+    fileName: "marvel-pack-ci.pdf",
+    downloadUrl: "./marvel-pack-ci.pdf",
+    mediaType: "pdf",
+    pageCount: 9,
+  },
+  {
+    id: "ci-presentation-alpha-prime",
+    code: "CI-PDF-003",
+    titleEn: "ALPHA PRIME FULFILLMENT Corporate Identity Guideline",
+    titleTh: "คู่มืออัตลักษณ์องค์กร ALPHA PRIME FULFILLMENT",
+    image: "./alpha-prime-fulfillment-ci.png",
+    fileName: "alpha-prime-fulfillment-ci.pdf",
+    downloadUrl: "./alpha-prime-fulfillment-ci.pdf",
+    mediaType: "pdf",
+    pageCount: 17,
+  },
+];
+
 const state = {
   lang: "th",
   main: "main",
@@ -2816,6 +2860,72 @@ const pageTransition = {
   layer: null,
 };
 
+const browserHistory = {
+  key: "tks-ai-library-state",
+  ready: false,
+  restoring: false,
+};
+
+function getBrowserHistorySnapshot(scrollY = window.scrollY) {
+  return {
+    lang: state.lang,
+    main: state.main,
+    view: state.view,
+    sub: state.sub,
+    query: state.query,
+    logoPreview: state.logoPreview,
+    templatePreview: state.templatePreview,
+    articlePreview: state.articlePreview,
+    articleReturnScrollY: state.articleReturnScrollY,
+    galleryReturnPosition: state.galleryReturnPosition,
+    madeWithUsExpanded: state.madeWithUsExpanded,
+    businessInfographicExpanded: state.businessInfographicExpanded,
+    businessCoverVisibleCount: state.businessCoverVisibleCount,
+    businessTimelineVisibleCount: state.businessTimelineVisibleCount,
+    scrollY,
+  };
+}
+
+function createBrowserHistoryEntry(scrollY = window.scrollY) {
+  return {
+    app: browserHistory.key,
+    snapshot: getBrowserHistorySnapshot(scrollY),
+  };
+}
+
+function initializeBrowserHistory() {
+  if (!("pushState" in window.history)) return;
+  window.history.scrollRestoration = "manual";
+  window.history.replaceState(createBrowserHistoryEntry(), document.title, window.location.href);
+  browserHistory.ready = true;
+}
+
+function preserveCurrentBrowserHistoryEntry() {
+  if (!browserHistory.ready || browserHistory.restoring) return;
+  window.history.replaceState(createBrowserHistoryEntry(), document.title, window.location.href);
+}
+
+function pushBrowserHistoryEntry() {
+  if (!browserHistory.ready || browserHistory.restoring) return;
+  window.history.pushState(createBrowserHistoryEntry(), document.title, window.location.href);
+}
+
+function restoreBrowserHistoryEntry(entry) {
+  if (!entry || entry.app !== browserHistory.key || !entry.snapshot) return;
+  browserHistory.restoring = true;
+  removeTransitionLayer();
+  const { scrollY = 0, ...snapshot } = entry.snapshot;
+  Object.assign(state, snapshot);
+  els.search.value = state.query;
+  render();
+  window.requestAnimationFrame(() => {
+    window.requestAnimationFrame(() => {
+      window.scrollTo({ top: scrollY, behavior: "auto" });
+      browserHistory.restoring = false;
+    });
+  });
+}
+
 const els = {
   hero: document.querySelector(".hero"),
   heroVideos: document.querySelectorAll(".hero-video"),
@@ -2837,6 +2947,7 @@ const els = {
   collectionBrowserGrid: document.querySelector("#collection-browser-grid"),
   openCollections: document.querySelector("#open-collections"),
   backFromCollections: document.querySelector("#back-from-collections"),
+  corporateHomeGrid: document.querySelector("#corporate-home-grid"),
   homeAssetGrid: document.querySelector("#home-asset-grid"),
   homeMasonry: document.querySelector("#home-masonry"),
   collectionGrid: document.querySelector("#collection-grid"),
@@ -2995,6 +3106,10 @@ function getCustomTemplates(menuId, subId) {
     return madeWithUsTemplates;
   }
 
+  if (menuId === "corporate" && subId === "ciPresentations") {
+    return ciPresentationTemplates;
+  }
+
   return [];
 }
 
@@ -3076,8 +3191,8 @@ const corporateSubMenusWithoutReviews = new Set([
   "corporatePhotos",
   "productBusiness",
   "marketingMaterials",
-  "eventsActivities",
   "boardExecutives",
+  "ciPresentations",
 ]);
 
 function appendRandomReviewGallery(host, currentItem) {
@@ -3180,6 +3295,9 @@ function makeTemplates() {
           subId,
           image: template.image,
           fileName: template.fileName,
+          downloadUrl: template.downloadUrl,
+          mediaType: template.mediaType,
+          pageCount: template.pageCount,
           prompt: template.prompt ?? templatePromptBase,
         });
       });
@@ -3257,7 +3375,7 @@ function renderHomeAssets() {
       : subLabel(item.sub, menuId);
     const button = document.createElement("button");
     button.type = "button";
-    button.className = `home-asset-card${item.fixedPreview ? " home-asset-card-fixed" : ""}`;
+    button.className = `home-asset-card${item.fixedPreview ? " home-asset-card-fixed" : ""}${item.largeFixedPreview ? " home-asset-card-fixed-large" : ""}`;
     button.innerHTML = `
       <span>
         <strong>${itemLabel}</strong>
@@ -3285,6 +3403,50 @@ function renderHomeAssets() {
   }
 }
 
+function renderCorporateHomeAssets() {
+  els.corporateHomeGrid.replaceChildren();
+  const query = state.query.trim().toLowerCase();
+  const visibleAssets = corporateHomeAssets.filter((item) => {
+    const itemLabel = subLabel(item.sub, "corporate");
+    const itemCount = getMenuAssetCount("corporate", item.sub);
+    if (!query) return true;
+    return `${itemLabel} ${itemCount}`.toLowerCase().includes(query);
+  });
+
+  visibleAssets.forEach((item) => {
+    const itemCount = getMenuAssetCount("corporate", item.sub);
+    const itemLabel = subLabel(item.sub, "corporate");
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = `home-asset-card${item.fixedPreview ? " home-asset-card-fixed" : ""}${item.largeFixedPreview ? " home-asset-card-fixed-large" : ""}`;
+    button.innerHTML = `
+      <span>
+        <strong>${itemLabel}</strong>
+        <small>${itemCount} ${state.lang === "th" ? "รายการ" : "assets"}</small>
+      </span>
+      <img src="${item.image}" alt="" />
+    `;
+    button.addEventListener("click", () => {
+      transitionTo(() => {
+        state.main = "corporate";
+        state.view = "browse";
+        state.sub = item.sub;
+        state.templatePreview = null;
+        state.query = "";
+        els.search.value = "";
+      }, { scrollTop: true });
+    });
+    els.corporateHomeGrid.append(button);
+  });
+
+  if (visibleAssets.length === 0) {
+    const empty = document.createElement("p");
+    empty.className = "home-empty";
+    empty.textContent = copy[state.lang].noResults;
+    els.corporateHomeGrid.append(empty);
+  }
+}
+
 function renderHomeMasonry() {
   els.homeMasonry.replaceChildren();
   getHomeMasonryTemplates().forEach((item) => {
@@ -3308,17 +3470,32 @@ function renderHomeMasonry() {
   });
 }
 
+function getCollectionPreviewImage(item) {
+  if (!item.randomFromCategory || !item.sub) return item.image;
+  const categoryImages = getCustomTemplates("business", item.sub)
+    .map((template) => template.image)
+    .filter(Boolean);
+  if (categoryImages.length === 0) return item.image;
+  return categoryImages[Math.floor(Math.random() * categoryImages.length)];
+}
+
+function getCollectionItemCount(item) {
+  return item.sub ? getMenuAssetCount("business", item.sub) : item.count;
+}
+
 function renderCollections() {
   els.collectionGrid.replaceChildren();
   collections.forEach((item) => {
+    const previewImage = getCollectionPreviewImage(item);
+    const itemCount = getCollectionItemCount(item);
     const button = document.createElement("button");
     button.type = "button";
     button.className = "collection-item";
     button.innerHTML = `
-      <img src="${item.image}" alt="" />
+      <img src="${previewImage}" alt="" />
       <span>
         <strong>${item[state.lang]}</strong>
-        <small>${item.count} ${state.lang === "th" ? "รายการ" : "items"}</small>
+        <small>${itemCount} ${state.lang === "th" ? "รายการ" : "items"}</small>
       </span>
     `;
     els.collectionGrid.append(button);
@@ -3329,7 +3506,7 @@ function openCollection(item) {
   transitionTo(() => {
     state.main = "business";
     state.view = "browse";
-    state.sub = firstSubFor("business");
+    state.sub = item.sub ?? firstSubFor("business");
     state.templatePreview = null;
     state.query = "";
     els.search.value = "";
@@ -3339,13 +3516,15 @@ function openCollection(item) {
 function renderFeaturedCollections() {
   els.featuredCollectionGrid.replaceChildren();
   collections.slice(7, 10).forEach((item) => {
+    const previewImage = getCollectionPreviewImage(item);
+    const itemCount = getCollectionItemCount(item);
     const card = document.createElement("button");
     card.type = "button";
     card.className = "featured-collection-card";
     card.innerHTML = `
-      <img src="${item.image}" alt="" />
+      <img src="${previewImage}" alt="" />
       <strong>${item[state.lang]}</strong>
-      <span>${item.count} ${state.lang === "th" ? "รายการ" : "items"}</span>
+      <span>${itemCount} ${state.lang === "th" ? "รายการ" : "items"}</span>
     `;
     card.addEventListener("click", () => openCollection(item));
     els.featuredCollectionGrid.append(card);
@@ -3357,17 +3536,19 @@ function renderCollectionBrowser() {
   const query = state.query.trim().toLowerCase();
   const visibleItems = collectionBrowserItems.filter((item) => {
     if (!query) return true;
-    return `${item.en} ${item.th} ${item.count}`.toLowerCase().includes(query);
+    return `${item.en} ${item.th} ${getCollectionItemCount(item)}`.toLowerCase().includes(query);
   });
   visibleItems.forEach((item) => {
+    const previewImage = getCollectionPreviewImage(item);
+    const itemCount = getCollectionItemCount(item);
     const card = document.createElement("button");
     card.type = "button";
     card.className = "collection-browser-card";
     card.innerHTML = `
-      <img src="${item.image}" alt="" />
+      <img src="${previewImage}" alt="" />
       <span>
         <strong>${item[state.lang]}</strong>
-        <small>${item.count} ${state.lang === "th" ? "รายการ" : "items"}</small>
+        <small>${itemCount} ${state.lang === "th" ? "รายการ" : "items"}</small>
       </span>
     `;
     card.addEventListener("click", () => openCollection(item));
@@ -3775,6 +3956,7 @@ Use large numerical highlights, clear data visualization, simple icons and clean
 }
 
 function renderHomePage() {
+  renderCorporateHomeAssets();
   renderHomeAssets();
   renderHomeMasonry();
   renderCollections();
@@ -3853,6 +4035,7 @@ function renderGrid() {
     state.sub === "boardExecutives" ? "board-executive-grid" : "",
     state.sub === "productBusiness" ? "product-business-grid" : "",
     state.sub === "marketingMaterials" ? "awards-standards-grid" : "",
+    state.sub === "ciPresentations" ? "ci-pdf-grid" : "",
   ].filter(Boolean).join(" ");
   els.activeTitle.textContent = label(mainMenus, state.main);
   els.activeSubtitle.textContent = selectedTemplate ? selectedTemplate.title : subLabel(state.sub, state.main);
@@ -3869,7 +4052,8 @@ function renderGrid() {
     return;
   }
 
-  setBrowseExtrasHidden(false);
+  const isCiPresentationGallery = state.main === "corporate" && state.sub === "ciPresentations";
+  setBrowseExtrasHidden(isCiPresentationGallery);
 
   const isMadeWithUsGallery = state.main === "corporate" && state.sub === "madeWithUs";
   const isBusinessInfographicGallery = state.main === "business" && state.sub === "infographic";
@@ -3888,7 +4072,7 @@ function renderGrid() {
     && state.businessCoverVisibleCount < templates.length;
   const hasMoreBusinessTimeline = isBusinessTimelineGallery
     && state.businessTimelineVisibleCount < templates.length;
-  els.browseMore.hidden = !(
+  els.browseMore.hidden = isCiPresentationGallery || !(
     hasMoreBusinessCovers
     || hasMoreBusinessTimeline
     || (isCollapsedGallery && templates.length > 30)
@@ -3900,6 +4084,7 @@ function renderGrid() {
     const isProductBusiness = item.subId === "productBusiness";
     const isAwardsStandards = item.subId === "marketingMaterials";
     const isMadeWithUs = item.subId === "madeWithUs";
+    const isCiPdf = item.subId === "ciPresentations";
     const isBusinessCover = item.menuId === "business" && item.subId === "cover";
     const isBusinessInfographic = item.menuId === "business" && item.subId === "infographic";
     const isBusinessTimeline = item.menuId === "business" && item.subId === "timeline";
@@ -3909,6 +4094,7 @@ function renderGrid() {
       isProductBusiness ? "product-business-card" : "",
       isAwardsStandards ? "awards-standards-card" : "",
       isMadeWithUs ? "made-with-us-card" : "",
+      isCiPdf ? "made-with-us-card ci-pdf-card" : "",
       isBusinessCover ? "made-with-us-card business-cover-card" : "",
       isBusinessInfographic ? "made-with-us-card business-infographic-card" : "",
       isBusinessTimeline ? "made-with-us-card business-timeline-card" : "",
@@ -3918,7 +4104,7 @@ function renderGrid() {
     card.setAttribute("aria-label", `${item.menu} ${item.category} ${item.title}`);
     card.innerHTML = isExecutivePhoto
       ? `<img src="${item.image}" alt="${item.title}" /><span class="board-executive-name">${item.title}</span>`
-      : isMadeWithUs || isBusinessCover || isBusinessInfographic || isBusinessTimeline
+      : isMadeWithUs || isCiPdf || isBusinessCover || isBusinessInfographic || isBusinessTimeline
         ? `<img src="${item.image}" alt="${item.title}" /><span class="made-with-us-name">${item.title}</span>`
         : `<img src="${item.image}" alt="${item.title}" />`;
     if (isPromptTemplateDetailAvailable(item) || isDownloadTemplateDetailAvailable(item)) {
@@ -3948,7 +4134,9 @@ function renderGrid() {
     empty.textContent = copy[state.lang].noResults;
     els.grid.append(empty);
   }
-  renderFeaturedCollections();
+  if (!isCiPresentationGallery) {
+    renderFeaturedCollections();
+  }
 }
 
 function copyText(text, button) {
@@ -4286,6 +4474,8 @@ function renderTemplateDownloadDetail(item) {
   const detail = document.createElement("article");
   detail.className = "logo-preview";
   const isExecutivePhoto = item.subId === "boardExecutives";
+  const isPdfDocument = item.mediaType === "pdf";
+  const downloadHref = item.downloadUrl ?? item.image;
   const previewStageClass = [
     "logo-preview-stage",
     "template-download-stage",
@@ -4295,17 +4485,23 @@ function renderTemplateDownloadDetail(item) {
   detail.innerHTML = `
     <div class="logo-preview-toolbar">
       <button class="back-button template-download-back" type="button">${
-        state.lang === "th" ? "ย้อนกลับไปดูภาพทั้งหมด" : "Back to all photos"
+        isPdfDocument
+          ? (state.lang === "th" ? "ย้อนกลับไปดูไฟล์ PDF ทั้งหมด" : "Back to all PDF files")
+          : (state.lang === "th" ? "ย้อนกลับไปดูภาพทั้งหมด" : "Back to all photos")
       }</button>
-      <a class="download-button" href="${item.image}" download="${item.fileName}" aria-label="${
+      <a class="download-button" href="${downloadHref}" download="${item.fileName}" aria-label="${
         state.lang === "th" ? `ดาวน์โหลด ${item.title}` : `Download ${item.title}`
       }">
         <span class="download-symbol" aria-hidden="true">↓</span>
         ${state.lang === "th" ? "ดาวน์โหลด" : "Download"}
       </a>
     </div>
-    <div class="${previewStageClass}">
-      <img src="${item.image}" alt="${item.title}" />
+    <div class="${previewStageClass}${isPdfDocument ? " pdf-preview-stage" : ""}">
+      ${isPdfDocument
+        ? `<object data="${downloadHref}#view=FitH" type="application/pdf" aria-label="${item.title}">
+            <img src="${item.image}" alt="${item.title}" />
+          </object>`
+        : `<img src="${item.image}" alt="${item.title}" />`}
     </div>
   `;
   detail.querySelector(".template-download-back").addEventListener("click", () => {
@@ -4560,6 +4756,9 @@ function restoreGalleryPosition(position) {
 function transitionTo(updateState, options = {}) {
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   removeTransitionLayer();
+  if (options.history !== false) {
+    preserveCurrentBrowserHistoryEntry();
+  }
 
   if (reduceMotion) {
     updateState();
@@ -4568,6 +4767,9 @@ function transitionTo(updateState, options = {}) {
     }
     render();
     restoreGalleryPosition(options.restoreGalleryPosition);
+    if (options.history !== false) {
+      pushBrowserHistoryEntry();
+    }
     return;
   }
 
@@ -4584,6 +4786,9 @@ function transitionTo(updateState, options = {}) {
   }
   render();
   restoreGalleryPosition(options.restoreGalleryPosition);
+  if (options.history !== false) {
+    pushBrowserHistoryEntry();
+  }
 
   window.requestAnimationFrame(() => {
     layer.classList.add("is-fading");
@@ -4598,6 +4803,7 @@ els.search.addEventListener("input", (event) => {
   state.query = event.target.value;
   state.templatePreview = null;
   if (state.main === "main") {
+    renderCorporateHomeAssets();
     renderHomeAssets();
   } else if (state.view === "collections") {
     renderCollectionBrowser();
@@ -4661,5 +4867,10 @@ els.homeBack.addEventListener("click", () => {
   }, { scrollTop: true });
 });
 
+window.addEventListener("popstate", (event) => {
+  restoreBrowserHistoryEntry(event.state);
+});
+
 startHeroVideoRotation();
+initializeBrowserHistory();
 render();

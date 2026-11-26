@@ -11,6 +11,7 @@
       <header class="topbar">
         <a class="brand" href="#" aria-label="PDIO home">
           <img src="./pinfind-logo.png" alt="PDIO" />
+          <span class="brand-tagline">Your Work Starts Here</span>
         </a>
 
         <nav class="top-actions" aria-label="Primary navigation">
@@ -50,7 +51,24 @@
         </div>
       </section>
 
+      <p class="usage-restriction">
+        ขอสงวนสิทธิ์การใช้งานเทมเพลตเฉพาะภายในองค์กรเท่านั้น ห้ามนำไปใช้เพื่อวัตถุประสงค์ส่วนบุคคลหรือภายนอกองค์กรโดยเด็ดขาด
+      </p>
+
       <section class="main-home" id="main-home" aria-label="Main menu homepage">
+        <section class="home-section corporate-library-overview" aria-labelledby="corporate-library-title">
+          <h2 id="corporate-library-title" data-i18n="corporateLibraryTitle">Corporate Library</h2>
+          <div class="home-asset-grid corporate-home-grid" id="corporate-home-grid"></div>
+        </section>
+
+        <section class="home-section article-section" aria-labelledby="article-title">
+          <div class="section-row">
+            <h2 id="article-title" data-i18n="articleTitle">What's new in the TKS AI library?</h2>
+            <button class="view-all" type="button" data-i18n="viewAll">View all</button>
+          </div>
+          <div class="article-grid" id="article-grid"></div>
+        </section>
+
         <section class="home-section asset-overview" aria-labelledby="asset-overview-title">
           <h2 id="asset-overview-title" data-i18n="assetOverviewTitle">Template assets for every project</h2>
           <div class="home-asset-grid" id="home-asset-grid"></div>
@@ -73,14 +91,6 @@
             </div>
           </div>
           <div class="collection-grid" id="collection-grid"></div>
-        </section>
-
-        <section class="home-section article-section" aria-labelledby="article-title">
-          <div class="section-row">
-            <h2 id="article-title" data-i18n="articleTitle">What's new in the TKS AI library?</h2>
-            <button class="view-all" type="button" data-i18n="viewAll">View all</button>
-          </div>
-          <div class="article-grid" id="article-grid"></div>
         </section>
 
         <section class="home-section cta-section" aria-label="Quick actions">
@@ -110,7 +120,7 @@
       <section class="template-workspace" id="template-workspace" aria-labelledby="active-title">
         <div class="browse-status-row">
           <div class="browse-status">
-            <h1 id="active-title">Business</h1>
+            <h1 id="active-title">CREATIVE TEMPLATE COLLECTION</h1>
             <p id="active-subtitle">Presentation Slides</p>
           </div>
           <button class="home-back-button" id="home-back-button" type="button" aria-label="กลับหน้าแรก">
@@ -138,7 +148,7 @@
       <section class="collection-browser" id="collection-browser" aria-labelledby="collection-browser-title" hidden>
         <div class="collection-browser-head">
           <button class="back-button" id="back-from-collections" type="button" data-i18n="backToBusiness">
-            Back to Business
+            Back to Creative Template Collection
           </button>
           <h1 id="collection-browser-title" data-i18n="allCollectionsTitle">Curated collections</h1>
           <p data-i18n="allCollectionsBy">by INFINA</p>
