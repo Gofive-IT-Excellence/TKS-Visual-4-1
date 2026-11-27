@@ -1,0 +1,174 @@
+1. Geometric & Graphic Art — แนวเรขาคณิตและกราฟิก
+Keyword	Keyword	ใช้สร้างภาพแบบไหน
+1	Low Poly	ภาพประกอบด้วยรูปหลายเหลี่ยมจำนวนมาก คล้ายโมเดล 3D
+2	Polygon Art	ใช้ Polygon สร้างรูปร่าง ใกล้เคียง WPAP แต่ควบคุมสีได้อิสระกว่า
+3	Geometric Art	เน้นวงกลม สามเหลี่ยม สี่เหลี่ยม และรูปทรงเรขาคณิต
+4	Faceted Art	สร้างพื้นผิวเป็นเหลี่ยมคล้ายอัญมณี
+5	Geometric Portrait	เปลี่ยนใบหน้าคนให้ประกอบจากรูปทรงเรขาคณิต
+6	Abstract Geometry	ภาพนามธรรมที่ใช้รูปทรงและเส้นเป็นองค์ประกอบ
+7	Triangulation Art	ใช้สามเหลี่ยมจำนวนมากประกอบเป็นภาพ
+8	Mosaic Art	ภาพที่สร้างจากชิ้นส่วนเล็ก ๆ คล้ายโมเสก
+9	Stained Glass	คล้ายกระจกสีในโบสถ์ มีเส้นแบ่งพื้นที่สีชัดเจน
+10	Paper Cut Art	ภาพเหมือนกระดาษหลายชั้นที่ถูกตัดซ้อนกัน
+ตัวอย่าง Prompt
+portrait of a woman, geometric portrait, faceted art, vibrant colors, sharp polygon shapes
+
+
+2. Pop & Contemporary — แนว Pop Art และร่วมสมัย
+Keyword	Keyword	ใช้สร้างภาพแบบไหน
+11	Pop Art	สีสด Contrast สูง กลิ่นอายงานโฆษณาและวัฒนธรรมป๊อป
+12	Comic Pop Art	Pop Art ผสมลายเส้นการ์ตูน
+13	Halftone Art	ใช้จุด Halftone แบบงานพิมพ์การ์ตูน
+14	Ben-Day Dots	จุดสีแบบงานพิมพ์การ์ตูนยุคเก่า
+15	Neo Pop	Pop Art เวอร์ชันสมัยใหม่ สีสดและสะอาด
+16	Street Art	งานกราฟิกคล้ายศิลปะตามกำแพงเมือง
+17	Graffiti Art	ตัวอักษร สีสเปรย์ และกราฟิกแบบ Graffiti
+18	Urban Art	สไตล์ร่วมสมัยที่ได้แรงบันดาลใจจากเมือง
+19	Poster Art	ภาพเหมือนโปสเตอร์ เน้นองค์ประกอบและสีชัด
+20	Editorial Illustration	ภาพประกอบแบบนิตยสารหรือบทความระดับมืออาชีพ
+ 
+
+3. Illustration — ภาพวาดและภาพประกอบ
+Keyword	Keyword	ใช้สร้างภาพแบบไหน
+21	Digital Illustration	ภาพวาดดิจิทัลทั่วไป ควบคุมรูปแบบได้กว้าง
+22	Flat Illustration	สีแบน เรียบง่าย เหมาะกับ Infographic
+23	Vector Illustration	เส้นคม สีสะอาด เหมือนงาน Adobe Illustrator
+24	Minimal Illustration	ลดรายละเอียดเหลือเฉพาะองค์ประกอบสำคัญ
+25	Line Art	ใช้เส้นเป็นองค์ประกอบหลัก
+26	Monoline Art	ใช้เส้นที่มีความหนาใกล้เคียงกันทั้งภาพ
+27	Ink Illustration	ภาพวาดด้วยหมึก เน้นเส้นและน้ำหนักดำ
+28	Pen and Ink	ลายเส้นแบบปากกาและหมึก รายละเอียดสูง
+29	Sketch Art	คล้ายภาพร่างด้วยดินสอ
+30	Storybook Illustration	ภาพประกอบหนังสือนิทาน ดูอบอุ่นและเล่าเรื่องได้ดี
+ 
+
+4. Painting — แนวจิตรกรรม
+Keyword	Keyword	ใช้สร้างภาพแบบไหน
+31	Oil Painting	ภาพสีน้ำมัน มี Texture และมิติสูง
+32	Watercolor	สีน้ำ โปร่งเบา นุ่มนวล
+33	Gouache	คล้ายสีน้ำแต่สีทึบและสดกว่า
+34	Acrylic Painting	สีจัด รายละเอียดคมกว่าสีน้ำ
+35	Impasto	สีหนา เห็น Texture ของพู่กันชัด
+36	Palette Knife Painting	เหมือนใช้เกรียงปาดสี ให้ Texture หนา
+37	Pastel Art	สีพาสเทลนุ่ม ๆ เหมือนชอล์ก
+38	Charcoal Drawing	ภาพวาดถ่าน สีดำเทา Contrast สูง
+39	Pencil Drawing	ภาพดินสอสมจริง
+40	Colored Pencil	ภาพวาดดินสอสี รายละเอียดสูงแต่ยังดูวาดมือ
+ 
+
+5. Classical Art Movements — แนวศิลปะคลาสสิก
+Keyword	Keyword	ใช้สร้างภาพแบบไหน
+41	Impressionism	ใช้สีและแสงมากกว่ารายละเอียด
+42	Expressionism	สีและรูปทรงบิดเบี้ยวเพื่อถ่ายทอดอารมณ์
+43	Cubism	แยกวัตถุออกเป็นรูปทรงหลายมุมมอง
+44	Surrealism	โลกเหนือจริง ความฝัน และสิ่งที่ไม่น่าจะเกิดร่วมกัน
+45	Art Nouveau	เส้นโค้ง ธรรมชาติ ดอกไม้ และความหรูหรา
+46	Art Deco	รูปทรงสมมาตร หรูหรา กลิ่นอายยุค 1920s
+47	Bauhaus	Functional, minimal และใช้รูปทรงพื้นฐาน
+48	Constructivism	รูปทรงเรขาคณิต โปสเตอร์ และ Composition ชัด
+49	Futurism	การเคลื่อนไหว ความเร็ว เทคโนโลยี
+50	Suprematism	รูปทรงเรขาคณิตพื้นฐานและพื้นที่ว่าง
+ 
+
+6. Asian Art — แนวศิลปะเอเชีย
+Keyword	Keyword	ใช้สร้างภาพแบบไหน
+51	Ukiyo-e	ภาพพิมพ์ไม้ญี่ปุ่นแบบดั้งเดิม
+52	Sumi-e	ภาพวาดหมึกจีน/ญี่ปุ่น ใช้น้อยแต่มีพลัง
+53	Chinese Ink Painting	ภาพหมึกจีน ภูเขา ธรรมชาติ หมอก
+54	Shan Shui	จิตรกรรมจีนแนวภูเขาและสายน้ำ
+55	Japanese Woodblock	ภาพพิมพ์ไม้ญี่ปุ่น สีแบนและเส้นชัด
+56	Minhwa	ศิลปะพื้นบ้านเกาหลี สีสดและมีสัญลักษณ์
+57	Korean Folk Art	งานศิลปะพื้นบ้านเกาหลี
+58	Thai Traditional Art	ลวดลายและองค์ประกอบศิลปะไทย
+59	Thai Contemporary Art	ศิลปะไทยผสมแนวร่วมสมัย
+60	Batik Art	ลวดลายคล้ายการเขียนเทียนและย้อมผ้า
+ 
+
+7. Cartoon, Anime & Character — การ์ตูนและตัวละคร
+Keyword	Keyword	ใช้สร้างภาพแบบไหน
+61	Anime	ภาพการ์ตูนญี่ปุ่น
+62	Manga	ลายเส้นแบบหนังสือการ์ตูนญี่ปุ่น
+63	Chibi	ตัวเล็ก หัวใหญ่ น่ารัก
+64	Kawaii	เน้นความน่ารัก สีอ่อน รูปทรงกลม
+65	Cartoon Illustration	การ์ตูนทั่วไป
+66	Comic Book Art	ภาพแบบหนังสือการ์ตูนตะวันตก
+67	Graphic Novel	การ์ตูนที่มี Mood จริงจังและ Cinematic
+68	Cel Shading	สีเป็นชั้น ๆ แบบ Animation
+69	2D Animation	ภาพแบบการ์ตูน Animation 2 มิติ
+70	Character Design	เหมาะกับการออกแบบ Character ใหม่
+ 
+
+8. 3D & CGI — ภาพสามมิติ
+Keyword	Keyword	ใช้สร้างภาพแบบไหน
+71	3D Render	ภาพเหมือนสร้างจากโปรแกรม 3D
+72	CGI	ภาพ Computer Generated สมจริง
+73	Stylized 3D	3D ที่ลดความสมจริง เพิ่มความเป็น Character
+74	Clay Render	ตัวละครเหมือนทำจากดินปั้น
+75	Claymation	ภาพแบบ Animation ดินปั้น
+76	Plastic Toy Style	เหมือนฟิกเกอร์พลาสติก
+77	Vinyl Toy	ตัวละครเหมือน Art Toy
+78	Miniature Diorama	โลกจำลองขนาดเล็ก
+79	Isometric 3D	มุมมอง 3D แบบ Isometric
+80	Papercraft 3D	เหมือนสร้างจากกระดาษพับและตัด
+ 
+
+9. Photography & Cinematic — ภาพถ่ายและภาพยนตร์
+Keyword	Keyword	ใช้สร้างภาพแบบไหน
+81	Photorealistic	เน้นความสมจริงเหมือนภาพถ่าย
+82	Hyperrealistic	สมจริงมาก เน้น Texture และรายละเอียด
+83	Cinematic	แสง สี และ Composition คล้ายภาพยนตร์
+84	Editorial Photography	ภาพแฟชั่น/นิตยสารระดับมืออาชีพ
+85	Fashion Photography	ภาพแฟชั่น เน้นเสื้อผ้าและ Pose
+86	Studio Portrait	Portrait ใน Studio ควบคุมแสงได้ชัด
+87	Fine Art Photography	ภาพถ่ายที่มีแนวคิดเชิงศิลปะ
+88	Film Photography	Mood คล้ายฟิล์ม มี Grain และโทนเฉพาะ
+89	Analog Photography	ภาพกล้องฟิล์มแบบย้อนยุค
+90	Documentary Photography	ภาพเหมือนจับเหตุการณ์จริง เป็นธรรมชาติ
+ 
+
+10. Future, Retro & Experimental — แนวอนาคตและทดลอง
+Keyword	Keyword	ใช้สร้างภาพแบบไหน
+91	Cyberpunk	เมืองอนาคต Neon เทคโนโลยี และ Mood มืด
+92	Solarpunk	โลกอนาคตสีเขียว เทคโนโลยีอยู่ร่วมกับธรรมชาติ
+93	Steampunk	เทคโนโลยีจักรกลไอน้ำแบบยุค Victorian
+94	Dieselpunk	เครื่องจักรหนักและโลก Retro Futuristic
+95	Retrofuturism	จินตนาการอนาคตแบบคนในอดีต
+96	Synthwave	Neon ม่วง-ชมพู ดวงอาทิตย์ Grid และยุค 80s
+97	Vaporwave	Pastel, glitch และบรรยากาศ Internet Retro
+98	Y2K Aesthetic	เทคโนโลยีและแฟชั่นช่วงปี 2000
+99	Holographic Art	สีรุ้งสะท้อนเหมือนวัสดุ Hologram
+100	Glitch Art	ภาพแตก Pixel สีเหลื่อม เหมือน Digital Error
+ 
+
+สูตรที่น่าสนใจกว่าการใช้ Keyword เดียว
+ความจริงแล้วการสร้างภาพให้ “มีลายเซ็น” ชัดเจน แนะนำให้ผสมประมาณ 3–5 Keyword เช่น
+1. WPAP + Low Poly
+portrait, WPAP, low poly, geometric facets, vibrant contrasting colors, sharp edges
+จะได้ภาพคล้าย WPAP แต่มีมิติมากขึ้น
+2. Polygon + Stained Glass
+female portrait, polygon art, stained glass, luminous colors, geometric facial planes
+หน้าจะกลายเป็นเหมือนกระจกสี
+3. Editorial + Geometric
+editorial portrait illustration, geometric art, sophisticated color palette, minimal background
+เหมาะกับภาพปกบทความหรือ Personal Brand
+4. Pop Art + Halftone
+pop art portrait, halftone dots, bold outlines, vivid colors, comic poster
+เหมาะกับปก Facebook และ Social Media
+5. Low Poly + Cyberpunk
+low poly portrait, cyberpunk, neon cyan and magenta, futuristic lighting
+จะออกมาเป็น Portrait อนาคต
+6. Paper Cut + 3D
+3D paper cut illustration, layered paper, soft shadows, intricate shapes
+เหมาะกับ Infographic และงานโฆษณา
+7. Ukiyo-e + Cyberpunk
+cyberpunk city, ukiyo-e, Japanese woodblock print, neon futuristic Tokyo
+เป็นการผสมอดีตกับอนาคตที่เด่นมาก
+8. Watercolor + Line Art
+watercolor portrait, delicate line art, soft pastel palette, white background
+เหมาะกับผู้หญิง เด็ก สุขภาพ และ Lifestyle
+9. Clay + Miniature
+claymation miniature diorama, tiny characters, playful 3D world
+เหมาะกับการสร้าง Visual Storytelling
+10. Cinematic + Surrealism
+cinematic surrealism, dramatic lighting, dreamlike environment, realistic subject
+เหมาะมากสำหรับภาพโฆษณาที่ต้องการหยุดสายตา

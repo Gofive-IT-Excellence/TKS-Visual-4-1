@@ -15,7 +15,7 @@
         </a>
 
         <nav class="top-actions" aria-label="Primary navigation">
-          <button class="nav-link" type="button" data-i18n="topLogin">
+          <button class="nav-link is-temporarily-hidden" type="button" data-i18n="topLogin">
             Sign in
           </button>
           <div class="language-toggle" aria-label="Language">
@@ -82,7 +82,7 @@
           <button class="load-more" type="button" data-i18n="loadMore">Explore more templates</button>
         </section>
 
-        <section class="home-section collection-section" aria-labelledby="collection-title">
+        <section class="home-section collection-section is-temporarily-hidden" aria-labelledby="collection-title">
           <div class="section-row">
             <h2 id="collection-title" data-i18n="collectionTitle">Curated collections and template packs</h2>
             <div class="collection-tabs" aria-label="Collection modes">
@@ -94,24 +94,27 @@
         </section>
 
         <section class="home-section cta-section" aria-label="Quick actions">
-          <div class="cta-card">
-            <span class="cta-icon">01</span>
+          <article class="cta-feature-card">
+            <button class="cta-feature-cover" type="button" id="open-style-keywords-guide" aria-label="Open 100 Style Keyword guide">
+              <img src="./style-keywords-cover.png" alt="Colorful layered paper art with an eye" />
+            </button>
             <h3 data-i18n="ctaOneTitle">Browse ready-made templates</h3>
             <p data-i18n="ctaOneText">Start from curated visuals for presentations, internal updates, and operations.</p>
-            <button type="button" data-i18n="ctaOneButton">See all templates</button>
-          </div>
-          <div class="cta-card">
-            <span class="cta-icon">02</span>
+          </article>
+          <article class="cta-feature-card">
+            <button class="cta-feature-cover" type="button" id="open-ai-prompts-guide" aria-label="Open AI prompts guide">
+              <img src="./ai-prompts-cover.png" alt="Illustration of a human hand reaching toward an AI robotic hand" />
+            </button>
             <h3 data-i18n="ctaTwoTitle">Create faster with AI prompts</h3>
             <p data-i18n="ctaTwoText">Use template directions as a starting point for your team's visual workflow.</p>
-            <button type="button" data-i18n="ctaTwoButton">Open guide</button>
-          </div>
-          <div class="cta-card accent">
-            <span class="cta-icon">03</span>
-            <h3 data-i18n="ctaThreeTitle">Upload your own template</h3>
-            <p data-i18n="ctaThreeText">Add internal assets and keep them searchable for everyone in your team.</p>
-            <button type="button" data-i18n="ctaThreeButton">Upload</button>
-          </div>
+          </article>
+          <article class="cta-feature-card">
+            <button class="cta-feature-cover" type="button" id="open-logo-ai-prompts-guide" aria-label="Open AI logo prompt guide">
+              <img src="./logo-ai-prompts-cover.png" alt="Abstract geometric logo design on a pale blue background" />
+            </button>
+            <h3 data-i18n="ctaThreeTitle">10 ChatGPT Prompts for AI Logo Design</h3>
+            <p data-i18n="ctaThreeText">Ready-to-copy prompts for designing logos across 10 real business categories.</p>
+          </article>
         </section>
       </section>
 
@@ -164,22 +167,16 @@
         </div>
         <div class="footer-columns">
           <div>
-            <h3 data-i18n="footerFind">Find</h3>
-            <a href="#" data-i18n="footerEditors">Editor's Choice</a>
-            <a href="#" data-i18n="footerCollections">Collections</a>
-            <a href="#" data-i18n="footerTemplates">Templates</a>
+            <h3 data-i18n="footerMainMenu">Main menu</h3>
+            <button type="button" data-footer-target="home" data-i18n="footerHome">Home</button>
+            <button type="button" data-footer-target="corporate" data-i18n="footerCorporate">Corporate Library</button>
+            <button type="button" data-footer-target="business" data-i18n="footerCreative">Creative Templates</button>
           </div>
           <div>
-            <h3 data-i18n="footerCommunity">Community</h3>
-            <a href="#" data-i18n="footerCreators">Creators</a>
-            <a href="#" data-i18n="footerAmbassador">Ambassador</a>
-            <a href="#" data-i18n="footerForum">Forum</a>
-          </div>
-          <div>
-            <h3 data-i18n="footerAbout">About</h3>
-            <a href="#" data-i18n="footerHelp">Help Center</a>
-            <a href="#" data-i18n="footerTerms">Terms</a>
-            <a href="#" data-i18n="footerPolicy">Policy</a>
+            <h3 data-i18n="footerGuides">Guides</h3>
+            <button type="button" data-footer-target="ai-guide" data-i18n="footerAiGuide">AI Prompt Guide</button>
+            <button type="button" data-footer-target="mood-guide" data-i18n="footerMoodGuide">Mood &amp; Tone</button>
+            <button type="button" data-footer-target="color-guide" data-i18n="footerColorGuide">Color Pairing</button>
           </div>
         </div>
       </footer>
@@ -189,6 +186,7 @@
     <script src="./template-downloads.js?v=20260918c"></script>
     <script src="./preview-downloads.js?v=20260918c"></script>
     <script src="./timeline-roadmap-data.js?v=20261111"></script>
+    <script src="./style-keywords-data.js?v=20261127"></script>
     <script src="./script.js?v=20261026-coverstock-pagination"></script>
   </body>
 </html>

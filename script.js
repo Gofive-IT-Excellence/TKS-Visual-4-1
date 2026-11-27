@@ -22,7 +22,7 @@ const corporateSubMenus = [
   { id: "brandIdentity", en: "Brand & Identity", th: "แบรนด์และอัตลักษณ์องค์กร" },
   { id: "corporatePhotos", en: "Corporate Photos", th: "ภาพถ่ายองค์กร" },
   { id: "productBusiness", en: "Product & Business", th: "สินค้าและธุรกิจ" },
-  { id: "marketingMaterials", en: "Awards and Standards", th: "รางวัลและมาตรฐานภาพ" },
+  { id: "marketingMaterials", en: "Awards and Standards", th: "รางวัลและมาตรฐาน" },
   { id: "boardExecutives", en: "Board & Executive Photos", th: "ภาพคณะกรรมการและผู้บริหาร" },
   { id: "ciPresentations", en: "CI Presentation for logo", th: "CI สำหรับโลโก้องค์กร" },
   { id: "madeWithUs", en: "Made with Us", th: "สร้างไปกับพวกเรา" },
@@ -64,14 +64,14 @@ const copy = {
     allCollectionsTitle: "Curated collections",
     allCollectionsBy: "by INFINA",
     backToBusiness: "Back to Creative Template Collection",
-    ctaOneTitle: "Browse ready-made templates",
-    ctaOneText: "Start from curated visuals for presentations, internal updates, and operations.",
-    ctaOneButton: "See all templates",
+    ctaOneTitle: "100 Style Keywords for Every Generation Style",
+    ctaOneText: "Explore 100 visual style keywords with clear meanings, prompt examples, and powerful combinations.",
+    ctaOneButton: "Open keyword guide",
     ctaTwoTitle: "Create faster with AI prompts",
     ctaTwoText: "Use template directions as a starting point for your team's visual workflow.",
     ctaTwoButton: "Open guide",
-    ctaThreeTitle: "Upload your own template",
-    ctaThreeText: "Add internal assets and keep them searchable for everyone in your team.",
+    ctaThreeTitle: "10 ChatGPT Prompts for AI Logo Design",
+    ctaThreeText: "Ready-to-copy prompts for designing logos across 10 real business categories.",
     ctaThreeButton: "Upload",
     footerText: "Your Work Starts Here",
     footerFind: "Find",
@@ -86,6 +86,14 @@ const copy = {
     footerHelp: "Help Center",
     footerTerms: "Terms",
     footerPolicy: "Policy",
+    footerMainMenu: "Main menu",
+    footerHome: "Home",
+    footerCorporate: "Corporate Library",
+    footerCreative: "Creative Templates",
+    footerGuides: "Guides",
+    footerAiGuide: "AI Prompt Guide",
+    footerMoodGuide: "Mood & Tone",
+    footerColorGuide: "Color Pairing",
   },
   th: {
     topExplore: "คลังเทมเพลต",
@@ -116,14 +124,14 @@ const copy = {
     allCollectionsTitle: "คอลเลกชันที่ผ่านการคัดสรร",
     allCollectionsBy: "โดย INFINA",
     backToBusiness: "กลับไปหน้าศูนย์รวมเทมเพลตและไอเดียที่สร้างสรรค์สำหรับคุณ",
-    ctaOneTitle: "ดูเทมเพลตพร้อมใช้งาน",
-    ctaOneText: "เริ่มจากภาพที่คัดไว้สำหรับพรีเซนเทชัน ข่าวสารภายใน และงานปฏิบัติการ",
-    ctaOneButton: "ดูเทมเพลตทั้งหมด",
+    ctaOneTitle: "100 Style Keyword ครอบจักรวาลสาย gen",
+    ctaOneText: "รวมคีย์เวิร์ดสไตล์ภาพ พร้อมความหมาย ตัวอย่าง Prompt และสูตรผสมที่นำไปใช้ได้จริง",
+    ctaOneButton: "เปิดคู่มือ Keyword",
     ctaTwoTitle: "สร้างงานเร็วขึ้นด้วย AI prompts",
     ctaTwoText: "ใช้แนวทางจากเทมเพลตเป็นจุดเริ่มต้นสำหรับเวิร์กโฟลว์ภาพของทีม",
     ctaTwoButton: "เปิดคู่มือ",
-    ctaThreeTitle: "อัปโหลดเทมเพลตของคุณ",
-    ctaThreeText: "เพิ่มแอสเซ็ตภายในและทำให้ทุกคนในทีมค้นหาได้ง่าย",
+    ctaThreeTitle: "10 ชุดคำสั่ง Prompt ChatGPT ออกแบบโลโก้ AI",
+    ctaThreeText: "รวม Prompt พร้อมใช้สำหรับออกแบบโลโก้ใน 10 ธุรกิจจริง คัดลอกไปใช้งานได้ทันที",
     ctaThreeButton: "อัปโหลด",
     footerText: "Your Work Starts Here",
     footerFind: "ค้นหา",
@@ -138,6 +146,14 @@ const copy = {
     footerHelp: "ศูนย์ช่วยเหลือ",
     footerTerms: "เงื่อนไข",
     footerPolicy: "นโยบาย",
+    footerMainMenu: "เมนูหลัก",
+    footerHome: "หน้าแรก",
+    footerCorporate: "ห้องสมุดองค์กร",
+    footerCreative: "เทมเพลตสร้างสรรค์",
+    footerGuides: "คู่มือการใช้งาน",
+    footerAiGuide: "คู่มือ AI Prompt",
+    footerMoodGuide: "Mood & Tone",
+    footerColorGuide: "การจับคู่สี",
   },
 };
 
@@ -253,21 +269,7 @@ const collections = [
   { en: "Lifestyle", th: "Lifestyle", count: 162, image: "./collection-icon-12-lifestyle.png" },
 ];
 
-const collectionBrowserItems = [
-  ...collections,
-  { en: "Mother's Day", th: "Mother's Day", count: 183, image: "./portrait.jpg" },
-  { en: "Fashion", th: "Fashion", count: 249, image: "./template-02.jpg" },
-  { en: "Nature Videos", th: "Nature Videos", count: 130, image: "./waves.jpg" },
-  { en: "Earth Day", th: "Earth Day", count: 200, image: "./template-03.jpg" },
-  { en: "Sky and Space", th: "Sky and Space", count: 250, image: "./template-04.jpg" },
-  { en: "Happy Easter", th: "Happy Easter", count: 87, image: "./template-05.jpg" },
-  { en: "Spring", th: "Spring", count: 300, image: "./hero-flower.jpg" },
-  { en: "Celebrating Women", th: "Celebrating Women", count: 220, image: "./illustration.png" },
-  { en: "Valentine's Day", th: "Valentine's Day", count: 250, image: "./gif-card.gif" },
-  { en: "Brazil", th: "Brazil", count: 135, image: "./template-06.jpg" },
-  { en: "Lunar New Year", th: "Lunar New Year", count: 127, image: "./template-07.jpg" },
-  { en: "New Year Resolutions", th: "New Year Resolutions", count: 117, image: "./template-08.jpg" },
-];
+const collectionBrowserItems = [...collections];
 
 const articles = [
   {
@@ -2801,8 +2803,19 @@ const boardExecutiveTemplates = [
 
 const ciPresentationTemplates = [
   {
-    id: "ci-presentation-siampress",
+    id: "ci-presentation-tks-group",
     code: "CI-PDF-001",
+    titleEn: "T.K.S. GROUP Corporate Identity Guideline",
+    titleTh: "คู่มืออัตลักษณ์องค์กร T.K.S. GROUP",
+    image: "./tks-ci.png",
+    fileName: "tks-ci.pdf",
+    downloadUrl: "./tks-ci.pdf",
+    mediaType: "pdf",
+    pageCount: 9,
+  },
+  {
+    id: "ci-presentation-siampress",
+    code: "CI-PDF-002",
     titleEn: "Siampress Corporate Identity Guideline",
     titleTh: "คู่มืออัตลักษณ์องค์กร Siampress",
     image: "./siampress-ci-logo.png",
@@ -2813,7 +2826,7 @@ const ciPresentationTemplates = [
   },
   {
     id: "ci-presentation-marvel-pack",
-    code: "CI-PDF-002",
+    code: "CI-PDF-003",
     titleEn: "MARVEL PACK Corporate Identity Guideline",
     titleTh: "คู่มืออัตลักษณ์องค์กร MARVEL PACK",
     image: "./marvel-pack-ci.png",
@@ -2824,7 +2837,7 @@ const ciPresentationTemplates = [
   },
   {
     id: "ci-presentation-alpha-prime",
-    code: "CI-PDF-003",
+    code: "CI-PDF-004",
     titleEn: "ALPHA PRIME FULFILLMENT Corporate Identity Guideline",
     titleTh: "คู่มืออัตลักษณ์องค์กร ALPHA PRIME FULFILLMENT",
     image: "./alpha-prime-fulfillment-ci.png",
@@ -2850,6 +2863,7 @@ const state = {
   businessInfographicExpanded: false,
   businessCoverVisibleCount: 30,
   businessTimelineVisibleCount: 30,
+  galleryVisibleCounts: {},
   heroVideo: 0,
   heroVideoLayer: 0,
 };
@@ -2882,6 +2896,7 @@ function getBrowserHistorySnapshot(scrollY = window.scrollY) {
     businessInfographicExpanded: state.businessInfographicExpanded,
     businessCoverVisibleCount: state.businessCoverVisibleCount,
     businessTimelineVisibleCount: state.businessTimelineVisibleCount,
+    galleryVisibleCounts: state.galleryVisibleCounts,
     scrollY,
   };
 }
@@ -2946,6 +2961,9 @@ const els = {
   featuredCollectionGrid: document.querySelector("#featured-collection-grid"),
   collectionBrowserGrid: document.querySelector("#collection-browser-grid"),
   openCollections: document.querySelector("#open-collections"),
+  openStyleKeywordsGuide: document.querySelector("#open-style-keywords-guide"),
+  openAiPromptsGuide: document.querySelector("#open-ai-prompts-guide"),
+  openLogoAiPromptsGuide: document.querySelector("#open-logo-ai-prompts-guide"),
   backFromCollections: document.querySelector("#back-from-collections"),
   corporateHomeGrid: document.querySelector("#corporate-home-grid"),
   homeAssetGrid: document.querySelector("#home-asset-grid"),
@@ -2954,6 +2972,7 @@ const els = {
   articleGrid: document.querySelector("#article-grid"),
   articleDetail: document.querySelector("#article-detail"),
   langButtons: document.querySelectorAll(".lang-option"),
+  footerActions: document.querySelectorAll("[data-footer-target]"),
   i18n: document.querySelectorAll("[data-i18n]"),
 };
 
@@ -3126,9 +3145,7 @@ function getMenuAssetCount(menuId, subId) {
     return businessTimelineTemplates.length;
   }
 
-  const customCount = getCustomTemplates(menuId, subId).length;
-  const hasGeneratedTemplates = Boolean(templateNames[subId]?.length);
-  return hasGeneratedTemplates ? Math.max(12, customCount) : customCount;
+  return getCustomTemplates(menuId, subId).length;
 }
 
 function getCorporateLibraryAssetCount() {
@@ -3279,9 +3296,6 @@ function makeTemplates() {
       : availableSubMenus.map((menu) => menu.id);
 
     subIds.forEach((subId) => {
-      const names = (state.lang === "th" ? templateNamesTh[subId] : templateNames[subId]) ?? [];
-      const menuIndex = Math.max(0, mainMenus.slice(1).findIndex((menu) => menu.id === menuId));
-      const subIndex = Math.max(0, availableSubMenus.findIndex((menu) => menu.id === subId));
       const customTemplates = getCustomTemplates(menuId, subId);
 
       customTemplates.forEach((template) => {
@@ -3302,27 +3316,6 @@ function makeTemplates() {
         });
       });
 
-      if (names.length === 0) return;
-
-      const templateTarget = menuId === "business" && subId === "cover"
-        ? customTemplates.length
-        : 12;
-
-      for (let i = 0; i < templateTarget - customTemplates.length; i += 1) {
-        const imageIndex = (menuIndex * 8 + subIndex * 4 + i) % imagePool.length;
-        const templateNumber = customTemplates.length + i + 1;
-        all.push({
-          id: `${menuId}-${subId}-${templateNumber}`,
-          code: `TPL-${String(menuIndex * 80 + subIndex * 12 + templateNumber).padStart(3, "0")}`,
-          title: names[i % names.length],
-          menu: label(mainMenus, menuId),
-          menuId,
-          category: subLabel(subId, menuId),
-          subId,
-          image: imagePool[imageIndex],
-          prompt: templatePromptBase,
-        });
-      }
     });
   });
 
@@ -3470,13 +3463,16 @@ function renderHomeMasonry() {
   });
 }
 
-function getCollectionPreviewImage(item) {
-  if (!item.randomFromCategory || !item.sub) return item.image;
+function getCollectionPreviewTemplate(item) {
+  if (!item.randomFromCategory || !item.sub) return null;
   const categoryImages = getCustomTemplates("business", item.sub)
-    .map((template) => template.image)
-    .filter(Boolean);
-  if (categoryImages.length === 0) return item.image;
+    .filter((template) => template.image);
+  if (categoryImages.length === 0) return null;
   return categoryImages[Math.floor(Math.random() * categoryImages.length)];
+}
+
+function getCollectionPreviewImage(item) {
+  return getCollectionPreviewTemplate(item)?.image ?? item.image;
 }
 
 function getCollectionItemCount(item) {
@@ -3516,7 +3512,8 @@ function openCollection(item) {
 function renderFeaturedCollections() {
   els.featuredCollectionGrid.replaceChildren();
   collections.slice(7, 10).forEach((item) => {
-    const previewImage = getCollectionPreviewImage(item);
+    const previewTemplate = getCollectionPreviewTemplate(item);
+    const previewImage = previewTemplate?.image ?? item.image;
     const itemCount = getCollectionItemCount(item);
     const card = document.createElement("button");
     card.type = "button";
@@ -3526,7 +3523,22 @@ function renderFeaturedCollections() {
       <strong>${item[state.lang]}</strong>
       <span>${itemCount} ${state.lang === "th" ? "รายการ" : "items"}</span>
     `;
-    card.addEventListener("click", () => openCollection(item));
+    card.addEventListener("click", () => {
+      if (!previewTemplate) {
+        openCollection(item);
+        return;
+      }
+      transitionTo(() => {
+        state.main = "business";
+        state.view = "browse";
+        state.sub = item.sub;
+        state.templatePreview = previewTemplate.id;
+        state.logoPreview = null;
+        state.articlePreview = null;
+        state.query = "";
+        els.search.value = "";
+      }, { scrollTop: true });
+    });
     els.featuredCollectionGrid.append(card);
   });
 }
@@ -3597,6 +3609,296 @@ function renderArticles() {
 }
 
 function renderArticleDetail() {
+  if (state.articlePreview === "style-keyword-universe-guide") {
+    els.articleDetail.innerHTML = `
+      <article class="prompt-guide-article keyword-universe-guide">
+        <button class="back-button article-detail-back" type="button">ย้อนกลับ</button>
+        <header class="prompt-guide-hero keyword-universe-hero">
+          <div class="prompt-guide-hero-copy">
+            <span class="prompt-guide-kicker">VISUAL STYLE PROMPT LIBRARY</span>
+            <h1>100 AI Art Style Keywords</h1>
+            <p>คู่มือเลือกสไตล์ศิลปะเพื่อสร้างภาพด้วย AI</p>
+          </div>
+          <img src="./style-keyword-universe-hero.png" alt="จักรวาลงานสร้างสรรค์และสื่อดิจิทัลที่เชื่อมต่อกันด้วย AI" />
+        </header>
+        <div class="prompt-guide-content keyword-universe-content">
+          <div id="style-keyword-content" class="style-keyword-content" aria-live="polite">
+            <p class="keyword-loading">กำลังเตรียมคลัง Keyword…</p>
+          </div>
+        </div>
+      </article>
+    `;
+
+    const escapeKeywordHtml = (value) => String(value)
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;")
+      .replaceAll("'", "&#039;");
+
+    const renderKeywordLibrary = (sourceText) => {
+      const categoryDescriptions = [
+        "สไตล์ที่ใช้รูปทรง เส้น และองค์ประกอบทางเรขาคณิตมาสร้างภาพ เหมาะกับงานกราฟิก ภาพบุคคล และงานศิลปะนามธรรม",
+        "สไตล์ที่ได้รับแรงบันดาลใจจากวัฒนธรรมสมัยนิยม งานโฆษณา ศิลปะเมือง และการออกแบบร่วมสมัย เหมาะกับงานโปสเตอร์และ Social Media",
+        "สไตล์ภาพวาดและภาพประกอบที่ใช้ได้ตั้งแต่งานกราฟิกเรียบง่ายไปจนถึงภาพประกอบที่มีรายละเอียดสูง เหมาะกับ Infographic หนังสือ และสื่อประชาสัมพันธ์",
+        "สไตล์งานจิตรกรรมที่จำลองเทคนิคการลงสีและพื้นผิวของงานศิลปะแบบดั้งเดิม เหมาะกับภาพศิลปะ ภาพบุคคล และภาพประกอบที่ต้องการอารมณ์เฉพาะตัว",
+        "รวบรวมแนวคิดและรูปแบบศิลปะจากยุคต่าง ๆ ที่มีเอกลักษณ์ด้านการใช้สี รูปทรง แสง และองค์ประกอบ เหมาะกับงานศิลปะที่ต้องการความโดดเด่นทางแนวคิด",
+        "สไตล์ศิลปะที่ได้รับแรงบันดาลใจจากวัฒนธรรมและศิลปะดั้งเดิมของประเทศในเอเชีย เหมาะกับงานที่ต้องการเอกลักษณ์ทางวัฒนธรรมและความงามแบบตะวันออก",
+        "สไตล์สำหรับสร้างตัวละคร คาแรกเตอร์ และภาพการ์ตูน ตั้งแต่ความน่ารักสดใสไปจนถึงงานภาพที่มีอารมณ์จริงจังและ Cinematic",
+        "สไตล์ที่ใช้สร้างภาพจำลองสามมิติ ตั้งแต่ภาพสมจริงไปจนถึงตัวละครและวัตถุที่มีลักษณะเหมือนของเล่น เหมาะกับงานโฆษณา Mascot และ Product Visualization",
+        "สไตล์ที่เน้นความสมจริง การจัดแสง มุมกล้อง และองค์ประกอบภาพแบบมืออาชีพ เหมาะกับงานโฆษณา ภาพบุคคล ภาพแฟชั่น และภาพเล่าเรื่อง",
+        "สไตล์ที่ผสมผสานเทคโนโลยี จินตนาการ โลกอนาคต และวัฒนธรรมย้อนยุค เหมาะกับงานโฆษณาแนว Futuristic และ Digital Art",
+      ];
+      const categories = [];
+      let currentCategory = null;
+      let expectsExample = false;
+      for (const rawLine of sourceText.split(/\r?\n/)) {
+        const line = rawLine.trim();
+        if (!line) continue;
+        if (line.startsWith("สูตรที่น่าสนใจกว่า")) break;
+        const categoryMatch = line.match(/^\d+\.\s+(.+?)\s+—\s+(.+)$/);
+        if (categoryMatch) {
+          currentCategory = { title: categoryMatch[1], thai: categoryMatch[2], items: [], example: "" };
+          categories.push(currentCategory);
+          expectsExample = false;
+          continue;
+        }
+        if (!currentCategory || line.startsWith("Keyword\t")) continue;
+        if (line === "ตัวอย่าง Prompt") {
+          expectsExample = true;
+          continue;
+        }
+        if (expectsExample) {
+          currentCategory.example = line;
+          expectsExample = false;
+          continue;
+        }
+        const itemMatch = line.match(/^(\d+)\t([^\t]+)\t(.+)$/);
+        if (itemMatch) {
+          currentCategory.items.push({ number: itemMatch[1], keyword: itemMatch[2], description: itemMatch[3] });
+        }
+      }
+
+      const mixes = [
+        ["WPAP + Low Poly", "ผสมศิลปะ WPAP กับรูปทรง Low Poly", "portrait, WPAP, low poly, geometric facets, vibrant contrasting colors, sharp edges", "จะได้ภาพคล้าย WPAP แต่มีมิติมากขึ้น"],
+        ["Polygon + Stained Glass", "ผสม Polygon Art กับกระจกสี", "female portrait, polygon art, stained glass, luminous colors, geometric facial planes", "หน้าจะกลายเป็นเหมือนกระจกสี"],
+        ["Editorial + Geometric", "ผสมภาพประกอบ Editorial กับรูปทรงเรขาคณิต", "editorial portrait illustration, geometric art, sophisticated color palette, minimal background", "เหมาะกับภาพปกบทความหรือ Personal Brand"],
+        ["Pop Art + Halftone", "ผสม Pop Art กับลายจุด Halftone", "pop art portrait, halftone dots, bold outlines, vivid colors, comic poster", "เหมาะกับปก Facebook และ Social Media"],
+        ["Low Poly + Cyberpunk", "ผสม Low Poly กับโลก Cyberpunk", "low poly portrait, cyberpunk, neon cyan and magenta, futuristic lighting", "จะออกมาเป็น Portrait อนาคต"],
+        ["Paper Cut + 3D", "ผสมศิลปะ Paper Cut กับภาพสามมิติ", "3D paper cut illustration, layered paper, soft shadows, intricate shapes", "เหมาะกับ Infographic และงานโฆษณา"],
+        ["Ukiyo-e + Cyberpunk", "ผสมภาพพิมพ์ไม้ญี่ปุ่นกับโลก Cyberpunk", "cyberpunk city, ukiyo-e, Japanese woodblock print, neon futuristic Tokyo", "เป็นการผสมอดีตกับอนาคตที่เด่นมาก"],
+        ["Watercolor + Line Art", "ผสมสีน้ำกับลายเส้น", "watercolor portrait, delicate line art, soft pastel palette, white background", "เหมาะกับผู้หญิง เด็ก สุขภาพ และ Lifestyle"],
+        ["Clay + Miniature", "ผสมงานดินปั้นกับโลกจำลองขนาดเล็ก", "claymation miniature diorama, tiny characters, playful 3D world", "เหมาะกับการสร้าง Visual Storytelling"],
+        ["Cinematic + Surrealism", "ผสมภาพยนตร์กับศิลปะเหนือจริง", "cinematic surrealism, dramatic lighting, dreamlike environment, realistic subject", "เหมาะมากสำหรับภาพโฆษณาที่ต้องการหยุดสายตา"],
+      ];
+
+      const categoryMarkup = categories.map((category, index) => `
+        <section class="keyword-category" data-keyword-category>
+          <header><span>${String(index + 1).padStart(2, "0")}</span><div><h2>${escapeKeywordHtml(category.title)}</h2><p>${escapeKeywordHtml(category.thai)}</p><small>${escapeKeywordHtml(categoryDescriptions[index])}</small></div></header>
+          <div class="keyword-text-list">
+            ${category.items.map((item) => `
+              <div class="keyword-text-item">
+                <h3>${String(item.number).padStart(2, "0")}. ${escapeKeywordHtml(item.keyword)}</h3>
+                <p>${escapeKeywordHtml(item.description)}</p>
+              </div>
+            `).join("")}
+          </div>
+          ${category.example ? `<div class="keyword-example"><span>ตัวอย่าง Prompt</span><code>${escapeKeywordHtml(category.example)}</code></div>` : ""}
+        </section>
+      `).join("");
+
+      const mixMarkup = mixes.map(([name, combination, prompt, description], index) => `
+        <article class="keyword-mix-card">
+          <span>${String(index + 1).padStart(2, "0")}</span><h3>${escapeKeywordHtml(name)}</h3>
+          <p class="keyword-mix-description">${escapeKeywordHtml(combination)}</p>
+          <div class="keyword-mix-prompt"><small>PROMPT</small><code>${escapeKeywordHtml(prompt)}</code></div>
+          <p><strong>ผลลัพธ์ที่ได้</strong>${escapeKeywordHtml(description)}</p>
+        </article>
+      `).join("");
+
+      const host = els.articleDetail.querySelector("#style-keyword-content");
+      host.innerHTML = `<div><header class="keyword-library-heading"><span>PART 1: ART STYLE KEYWORD LIBRARY</span><h2>คู่มือเลือกสไตล์ศิลปะเพื่อสร้างภาพด้วย AI</h2></header>${categoryMarkup}</div>
+        <section class="keyword-mix-section">
+          <header><span>PART 2: ADVANCED PROMPT COMBINATIONS</span><h2>สูตรผสม Art Style เพื่อสร้างภาพให้มีเอกลักษณ์</h2><p>การใช้ Keyword เพียงคำเดียวอาจทำให้ภาพมีลักษณะกว้างเกินไป แนะนำให้ผสมประมาณ 3–5 Keyword เข้าด้วยกัน เพื่อกำหนดแนวทางและลักษณะของภาพให้ชัดเจนยิ่งขึ้น</p></header>
+          <div class="keyword-mix-grid">${mixMarkup}</div>
+        </section>
+        <section class="keyword-key-takeaway">
+          <span>PART 3: KEY TAKEAWAY</span>
+          <h2>เข้าใจ Keyword แล้วสร้างสไตล์ของตัวเอง</h2>
+          <p>การสร้างภาพด้วย AI ไม่ได้จำกัดอยู่แค่การเลือก Art Style เพียงรูปแบบเดียว แต่สามารถนำ Keyword จากหลายหมวดมาผสมผสานกัน เพื่อสร้างภาพที่มีเอกลักษณ์และตอบโจทย์การใช้งานได้หลากหลาย</p>
+          <strong>100 Keywords + Creative Combinations = Unlimited Visual Possibilities</strong>
+        </section>`;
+
+    };
+
+    renderKeywordLibrary(window.STYLE_KEYWORD_TEXT ?? "");
+
+    els.articleDetail.querySelector(".article-detail-back").addEventListener("click", () => {
+      if (browserHistory.ready && window.history.length > 1) {
+        window.history.back();
+        return;
+      }
+      transitionTo(() => { state.articlePreview = null; });
+    });
+    return;
+  }
+
+  if (state.articlePreview === "logo-ai-prompts-guide") {
+    const logoPrompts = [
+      ["สำหรับร้านกาแฟสไตล์มินิมอล", "Cafe & Bistro", "ร้านกาแฟในปัจจุบันเน้นความเรียบง่าย แต่ต้องถ่ายรูปสวย โลโก้จึงต้องไม่รก แต่สื่อสารถึงรสชาติและบรรยากาศ", `ทำหน้าที่เป็นนักออกแบบกราฟิกมืออาชีพสายมินิมอล ออกแบบโลโก้สำหรับร้านกาแฟชื่อ 'SlowLife Brew' คอนเซปต์: ความเงียบสงบและการพักผ่อน สัญลักษณ์หลัก: ลายเส้นรูปเมล็ดกาแฟที่เปลี่ยนรูปร่างเป็นเปลญวนหรือรอยยิ้มอย่างแนบเนียน สไตล์: Line Art (ลายเส้นเดี่ยว) เรียบง่าย แต่ดูแพง สี: ใช้สีน้ำตาลเข้ม (Dark Roast) ตัดกับสีครีม (Oat Milk) บนพื้นหลังสีขาวสะอาดตา อารมณ์: อบอุ่น เป็นกันเอง และทันสมัย ข้อห้าม: ห้ามมีแก้วกาแฟแบบเดิมๆ ห้ามมีควันเยอะๆ ขอแบบคลีนๆ`],
+      ["สำหรับแบรนด์สกินแคร์ออแกนิค", "Organic Skincare", "ความน่าเชื่อถือและความบริสุทธิ์คือหัวใจของสินค้ากลุ่มนี้ โลโก้ต้องดูหรูหราแต่เข้าถึงธรรมชาติ", `รับบทเป็น Creative Director แบรนด์เครื่องสำอางไฮเอนด์ ออกแบบโลโก้ให้กับแบรนด์สกินแคร์ชื่อ 'PureLeaf' กลุ่มเป้าหมาย: ผู้หญิงวัยทำงานที่รักสุขภาพ สัญลักษณ์: รูปหยดน้ำที่มีใบไม้ซ้อนอยู่ข้างใน ใช้สัดส่วนทองคำ (Golden Ratio) ในการจัดวาง สไตล์: หรูหรา สง่างาม (Elegant Luxury) สี: เขียวพาสเทล (Sage Green) และสีทอง (Gold Foil) บนพื้นหลังสีขาว ฟอนต์ที่อยากเห็นในภาพ: ฟอนต์แบบ Serif บางๆ ที่ดูคลาสสิก อารมณ์: ธรรมชาติ บำบัด บริสุทธิ์ ปลอดภัย`],
+      ["สำหรับบริษัทเทคโนโลยีหรือสตาร์ทอัพ", "Tech Startup", "ต้องการความล้ำสมัย ความรวดเร็ว และความน่าเชื่อถือในโลกดิจิทัล", `สร้างโลโก้สำหรับบริษัท Tech Startup ชื่อ 'NovaCode' ที่ทำเกี่ยวกับ AI และ Blockchain สไตล์: Isometric Design (ภาพ 3 มิติแนวลึก) แบบ Flat Design สัญลักษณ์: รูปทรงลูกบาศก์ (Cube) ที่กำลังเรืองแสง เชื่อมต่อกันด้วยเส้นวงจรดิจิทัล เป็นรูปตัว N สี: ไล่เฉดสี (Gradient) จากสีน้ำเงินเข้ม (Deep Blue) ไปหาสีม่วงนีออน (Electric Purple) และสีฟ้าไซแอน (Cyan) พื้นหลังสีดำด้าน อารมณ์: ล้ำยุค รวดเร็ว ปลอดภัย และอัจฉริยะ หมายเหตุ: ขอแบบ Vector Style ที่ดูสะอาดตา ไม่มีเงาสะท้อนที่รกเกินไป`],
+      ["สำหรับร้านเบเกอรี่โฮมเมด", "Bakery & Pastry", "กลิ่นอายของความอบอุ่น ความใส่ใจ และรสชาติที่คุ้นเคย คือสิ่งที่ต้องสื่อสารออกมา", `ออกแบบโลโก้สไตล์วินเทจ (Vintage Emblem) สำหรับร้านเบเกอรี่ชื่อ 'Grandma's Oven' บรรยากาศ: เหมือนป้ายร้านขนมปังในปารีสยุค 1950 องค์ประกอบ: ภาพวาดลายเส้นมือ (Hand-drawn sketch) รูปหมวกเชฟขนมปังวางอยู่บนไม้นวดแป้งไขว้กัน ล้อมรอบด้วยรวงข้าวสาลีเป็นวงกลม สี: สีน้ำตาลไหม้ สีส้มอิฐ และสีเหลืองนวล เหมือนขนมปังอบใหม่ๆ พื้นผิว: ให้ความรู้สึกเหมือนพิมพ์ลงบนกระดาษคราฟท์ อารมณ์: อร่อย อบอุ่น ใส่ใจ ทำด้วยมือ`],
+      ["สำหรับธุรกิจอสังหาริมทรัพย์", "Real Estate", "ความมั่นคง แข็งแรง และการเติบโต คือคีย์เวิร์ดสำคัญของธุรกิจบ้านและที่ดิน", `สวมบทบาทผู้เชี่ยวชาญด้าน Corporate Identity ออกแบบโลโก้บริษัทอสังหาริมทรัพย์ 'Apex Estate' คอนเซปต์: ความมั่นคงและการเติบโต รูปทรง: รูปทรงเรขาคณิต (Geometric Shape) ที่ดูเหมือนหลังคาบ้านผสมกับลูกศรชี้ขึ้น สไตล์: Modern Abstract (นามธรรมทันสมัย) ใช้เส้นหนาและคมชัด สี: น้ำเงินกรมท่า (Navy Blue) คู่กับสีเงิน (Silver) เพื่อสื่อถึงความน่าเชื่อถือและความมั่งคั่ง อารมณ์: เป็นทางการ มืออาชีพ แข็งแกร่ง ไว้ใจได้`],
+      ["สำหรับช่องยูทูปเกมมิ่งหรือทีม E-Sports", "Gaming", "ต้องโดดเด่น ดุดัน และจดจำง่ายแม้จะดูผ่านหน้าจอมือถือเล็กๆ", `ออกแบบมาสคอตโลโก้ (Mascot Logo) สำหรับทีม E-Sports ชื่อ 'Thunder Fox' ตัวละคร: สุนัขจิ้งจอกที่มีดวงตาสีขาวเรืองแสง มีสายฟ้าฟาดรอบตัว ท่าทางดุดันพร้อมจู่โจม สไตล์: Vector Art แบบหนา สีสันฉูดฉาด ตัดเส้นขอบดำหนาๆ (Bold Outline) สี: เหลืองนีออน (Neon Yellow) ตัดกับม่วงเข้ม (Dark Violet) อารมณ์: พลังงานสูง ดุดัน รวดเร็ว ผู้ชนะ การใช้งาน: เหมาะสำหรับใช้เป็นรูปโปรไฟล์และสกรีนเสื้อทีม`],
+      ["สำหรับร้านเสื้อผ้าเด็ก", "Kids Fashion", "ความอ่อนโยน ความน่ารัก และความเป็นมิตร คือสิ่งที่พ่อแม่มองหา", `ออกแบบโลโก้ที่น่ารักและขี้เล่นสำหรับแบรนด์เสื้อผ้าเด็ก 'Little Cloud' สัญลักษณ์: ก้อนเมฆยิ้มแก้มแดง สวมมงกุฎดอกไม้เล็กๆ สไตล์: สีน้ำ (Watercolor Style) ที่ดูนุ่มนวล ฟุ้งๆ ไม่แข็งกระด้าง สี: พาสเทลหวานๆ ชมพูอ่อน ฟ้าอ่อน และเหลืองอ่อน บนพื้นหลังขาว อารมณ์: นุ่มนวล อ่อนโยน ปลอดภัยสำหรับผิวเด็ก มีความสุข สนุกสนาน`],
+      ["สำหรับสำนักงานกฎหมาย", "Law Firm", "ต้องดูมีความรู้ มีอำนาจ และน่าเคารพ การใช้สัญลักษณ์แบบดั้งเดิมมาปรับปรุงใหม่มักได้ผลดี", `ต้องการโลโก้ที่เป็นทางการสูงสุดสำหรับสำนักงานทนายความ 'Justice & Partners' สัญลักษณ์: การนำตัวอักษร J และ P มาเกี่ยวพันกัน (Monogram) อย่างซับซ้อนแต่ดูรู้เรื่อง คล้ายลายเซ็นหรือตราประทับ สไตล์: Classic Heraldry (ตราสัญลักษณ์แบบดั้งเดิม) แต่ลดทอนรายละเอียดให้ดูทันสมัยขึ้น (Simplified) สี: ดำและทอง (Black and Gold) เท่านั้น อารมณ์: ยุติธรรม เด็ดขาด มีอำนาจ และมีประวัติยาวนาน`],
+      ["สำหรับฟิตเนสหรือเทรนเนอร์ส่วนตัว", "Fitness & Gym", "ต้องกระตุ้นให้คนรู้สึกอยากขยับร่างกาย แข็งแรง และมีพลัง", `ออกแบบโลโก้สไตล์สปอร์ต สำหรับยิมชื่อ 'Iron Core' คอนเซปต์: ความแข็งแกร่งของร่างกาย สัญลักษณ์: การใช้ Negative Space (พื้นที่ว่าง) สร้างรูปดัมเบลที่ซ่อนอยู่ในรูปหัวใจหรือรูปโล่ สไตล์: Bold Typography (เน้นตัวอักษรหนา) ผสมกับไอคอน สี: แดงสด (Crimson Red) ตัดกับดำและเทาโลหะ อารมณ์: ฮึกเหิม ทรงพลัง แอคทีฟ ไม่ยอมแพ้`],
+      ["สำหรับร้านอาหารสตรีทฟู้ด", "Street Food", "อาหารสตรีทฟู้ดคือความสนุก รสจัดจ้าน และความรวดเร็ว โลโก้ต้องตะโกนเรียกลูกค้า", `ออกแบบโลโก้สไตล์ Retro Pop Art สำหรับร้านเบอร์เกอร์ชื่อ 'Smash Buns' ภาพหลัก: เบอร์เกอร์ชิ้นโตที่มีชีสเยิ้มๆ กำลังระเบิดความอร่อยออกมา สไตล์: การ์ตูนคอมิคอเมริกันยุค 90s มีจุดเม็ดสกรีน (Halftone dots) เป็นลูกเล่น สี: แดง เหลือง น้ำเงิน แม่สีสดๆ ตัดกันชัดเจน อารมณ์: สนุกสนาน อร่อยจนต้องตะโกน หิวกระหาย วัยรุ่น`],
+    ];
+    els.articleDetail.innerHTML = `
+      <article class="prompt-guide-article logo-prompt-guide">
+        <button class="back-button article-detail-back" type="button">ย้อนกลับ</button>
+        <header class="logo-prompt-hero">
+          <img src="./logo-ai-prompts-cover.png" alt="ภาพกราฟิกนามธรรมสำหรับงานออกแบบโลโก้" />
+          <div><span>AI LOGO PROMPT GUIDE</span><h1>10 ชุดคำสั่ง Prompt ChatGPT ออกแบบโลโก้ AI</h1><p>ชุดคำสั่งภาษาไทยพร้อมใช้ จำลองสถานการณ์จริงสำหรับ 10 ประเภทธุรกิจ</p></div>
+        </header>
+        <div class="logo-prompt-intro"><h2>10 Prompts พร้อมนำไปสร้างโลโก้</h2><p>คัดลอกไปใช้กับ ChatGPT ได้ทันที หรือแปลเป็นภาษาอังกฤษสำหรับใช้งานกับ Midjourney และเครื่องมือสร้างภาพอื่น ๆ</p></div>
+        <div class="logo-prompt-list">${logoPrompts.map(([title, label, intro, prompt], index) => `
+          <section class="logo-prompt-card">
+            <header><span>${String(index + 1).padStart(2, "0")}</span><div><small>${label}</small><h2>${title}</h2><p>${intro}</p></div></header>
+            <div class="logo-prompt-copy"><p>${prompt}</p><button type="button" data-copy-logo-prompt="${index}">คัดลอก Prompt</button></div>
+          </section>`).join("")}</div>
+      </article>`;
+
+    els.articleDetail.querySelectorAll("[data-copy-logo-prompt]").forEach((button) => {
+      button.addEventListener("click", async () => {
+        const prompt = logoPrompts[Number(button.dataset.copyLogoPrompt)][3];
+        try {
+          await navigator.clipboard.writeText(prompt);
+          button.textContent = "คัดลอกแล้ว";
+          window.setTimeout(() => { button.textContent = "คัดลอก Prompt"; }, 1600);
+        } catch {
+          button.textContent = "กรุณาคัดลอกจากข้อความ";
+        }
+      });
+    });
+    els.articleDetail.querySelector(".article-detail-back").addEventListener("click", () => {
+      if (browserHistory.ready && window.history.length > 1) { window.history.back(); return; }
+      transitionTo(() => { state.articlePreview = null; });
+    });
+    return;
+  }
+
+  if (state.articlePreview === "ai-prompts-fast-work-guide") {
+    els.articleDetail.innerHTML = `
+      <article class="prompt-guide-article ai-learning-guide">
+        <button class="back-button article-detail-back" type="button">ย้อนกลับ</button>
+        <header class="prompt-guide-hero ai-learning-hero">
+          <div class="prompt-guide-hero-copy">
+            <span class="prompt-guide-kicker">AI PROMPT LEARNING GUIDE</span>
+            <h1>สร้างงานเร็วขึ้นด้วย AI Prompts</h1>
+            <p>เปลี่ยนคำสั่งธรรมดา ให้กลายเป็นผลงานที่มีคุณภาพ ด้วยพลังของ AI</p>
+          </div>
+          <img src="./ai-prompts-fast-guide-hero.png" alt="หุ่นยนต์ AI และแผนภาพสมองเชื่อมต่อกับงานหลากหลายประเภท" />
+        </header>
+
+        <div class="prompt-guide-content ai-learning-content">
+          <section class="learning-section">
+            <span class="learning-number">01</span>
+            <div>
+              <h2>สูตรเขียน Prompt ให้ได้ผลลัพธ์ที่ดี</h2>
+              <p>ลองใช้สูตร 5 องค์ประกอบนี้ในการเขียนคำสั่ง</p>
+              <div class="prompt-formula-grid">
+                <article><strong>Role</strong><p>กำหนดบทบาทให้ AI เช่น นักการตลาด นักออกแบบ หรือผู้เชี่ยวชาญด้านข้อมูล</p></article>
+                <article><strong>Task</strong><p>ระบุสิ่งที่ต้องการให้ AI ทำอย่างชัดเจน</p></article>
+                <article><strong>Context</strong><p>ให้ข้อมูล เป้าหมาย และรายละเอียดประกอบ</p></article>
+                <article><strong>Format</strong><p>กำหนดรูปแบบผลลัพธ์ที่ต้องการ</p></article>
+                <article><strong>Tone</strong><p>กำหนดน้ำเสียงและสไตล์ของงาน</p></article>
+              </div>
+            </div>
+          </section>
+
+          <section class="learning-section">
+            <span class="learning-number">02</span>
+            <div>
+              <h2>ตัวอย่างการใช้งานจริง</h2>
+              <div class="learning-example-grid">
+                <article>
+                  <span>งานเขียนและประชาสัมพันธ์</span>
+                  <p class="weak-prompt"><strong>คำสั่งทั่วไป</strong> “ช่วยเขียนข้อความประชาสัมพันธ์สินค้า”</p>
+                  <p><strong>คำสั่งแบบมีประสิทธิภาพ</strong> “คุณคือนักการตลาดมืออาชีพ ช่วยเขียนข้อความประชาสัมพันธ์ผลิตภัณฑ์กระดาษสำหรับลูกค้าองค์กร โดยเน้นคุณภาพ ความคุ้มค่า และความน่าเชื่อถือ ใช้ภาษากระชับ ทันสมัย พร้อม Headline 3 ตัวเลือก สำหรับโพสต์ Facebook”</p>
+                </article>
+                <article>
+                  <span>งานนำเสนอ</span>
+                  <p>“คุณคือผู้เชี่ยวชาญด้าน Presentation ช่วยสรุปข้อมูลรายงานผลประกอบการให้อยู่ในรูปแบบสไลด์นำเสนอ 5 หน้า โดยมีหัวข้อสำคัญ ตัวเลขเด่น และ Key Takeaways ใช้ภาษาธุรกิจที่เข้าใจง่าย”</p>
+                </article>
+                <article>
+                  <span>งานวิเคราะห์ข้อมูล</span>
+                  <p>“คุณคือนักวิเคราะห์ข้อมูลธุรกิจ ช่วยวิเคราะห์ข้อมูลยอดขายรายเดือน เปรียบเทียบแนวโน้มการเติบโต ระบุจุดแข็ง จุดที่ควรปรับปรุง และเสนอแนวทางเพิ่มยอดขาย สรุปเป็นตารางพร้อมข้อเสนอแนะ”</p>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <section class="learning-section">
+            <span class="learning-number">03</span>
+            <div>
+              <h2>เทคนิคสำคัญ: อย่าหยุดแค่คำสั่งแรก</h2>
+              <p>การใช้ AI ให้เกิดประสิทธิภาพสูงสุด ไม่จำเป็นต้องได้คำตอบที่สมบูรณ์ตั้งแต่ครั้งแรก เราสามารถสั่งให้ AI ปรับปรุงผลงานต่อเนื่องได้</p>
+              <div class="iteration-prompts">
+                <span>ช่วยทำให้สั้นลงอีก 30%</span>
+                <span>ปรับภาษาให้ดูเป็นมืออาชีพมากขึ้น</span>
+                <span>ขออีก 5 ไอเดียที่แตกต่างจากเดิม</span>
+                <span>ช่วยเพิ่มตัวอย่างที่นำไปใช้ได้จริง</span>
+                <span>ปรับรูปแบบให้เหมาะสำหรับผู้บริหาร</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="learning-section practice-section">
+            <span class="learning-number">04</span>
+            <div>
+              <h2>ลองทำด้วยตัวเอง</h2>
+              <p>เลือกงานที่คุณต้องทำเป็นประจำ 1 งาน แล้วลองนำสูตร <strong>Role + Task + Context + Format + Tone</strong> ไปใช้กับ AI</p>
+              <p>เปรียบเทียบผลลัพธ์ระหว่างคำสั่งทั่วไปกับคำสั่งที่มีรายละเอียดครบถ้วน คุณจะเห็นความแตกต่างได้อย่างชัดเจน</p>
+            </div>
+          </section>
+
+          <section class="learning-section caution-section">
+            <span class="learning-number">05</span>
+            <div>
+              <h2>สิ่งที่ควรระวังในการใช้ AI</h2>
+              <ul>
+                <li>ตรวจสอบความถูกต้องของข้อมูลก่อนนำไปใช้</li>
+                <li>ไม่ป้อนข้อมูลลับขององค์กรหรือข้อมูลส่วนบุคคลโดยไม่ได้รับอนุญาต</li>
+                <li>ตรวจสอบภาษา ตัวเลข และรายละเอียดสำคัญทุกครั้ง</li>
+                <li>ใช้ AI เป็นผู้ช่วย ไม่ใช่ผู้ตัดสินใจแทนมนุษย์ทั้งหมด</li>
+              </ul>
+            </div>
+          </section>
+
+          <aside class="learning-takeaway">
+            <span>KEY TAKEAWAY</span>
+            <blockquote>“ทำงานเร็วขึ้น ไม่ใช่แค่ใช้ AI ให้เป็น แต่ต้องรู้จักสั่ง AI ให้ถูกวิธี”</blockquote>
+            <p>เริ่มต้นจาก Prompt ที่ดี แล้วเปลี่ยนงานธรรมดาให้เป็นงานที่มีประสิทธิภาพมากขึ้น</p>
+          </aside>
+        </div>
+      </article>
+    `;
+
+    els.articleDetail.querySelector(".article-detail-back").addEventListener("click", () => {
+      if (browserHistory.ready && window.history.length > 1) {
+        window.history.back();
+        return;
+      }
+      transitionTo(() => {
+        state.articlePreview = null;
+      });
+    });
+    return;
+  }
+
   if (state.articlePreview === "popular-color-combinations") {
     const colorPairs = [
       ["Blue & Orange", "#1f5687", "#f5a13a", "น่าเชื่อถือ ตื่นตัว โดดเด่น", "Corporate · Technology · Advertising"],
@@ -4055,28 +4357,10 @@ function renderGrid() {
   const isCiPresentationGallery = state.main === "corporate" && state.sub === "ciPresentations";
   setBrowseExtrasHidden(isCiPresentationGallery);
 
-  const isMadeWithUsGallery = state.main === "corporate" && state.sub === "madeWithUs";
-  const isBusinessInfographicGallery = state.main === "business" && state.sub === "infographic";
-  const isBusinessCoverGallery = state.main === "business" && state.sub === "cover";
-  const isBusinessTimelineGallery = state.main === "business" && state.sub === "timeline";
-  const isCollapsedGallery = (isMadeWithUsGallery && !state.madeWithUsExpanded)
-    || (isBusinessInfographicGallery && !state.businessInfographicExpanded);
-  const visibleTemplates = isBusinessCoverGallery
-    ? templates.slice(0, state.businessCoverVisibleCount)
-    : isBusinessTimelineGallery
-      ? templates.slice(0, state.businessTimelineVisibleCount)
-    : isCollapsedGallery
-      ? templates.slice(0, 30)
-      : templates;
-  const hasMoreBusinessCovers = isBusinessCoverGallery
-    && state.businessCoverVisibleCount < templates.length;
-  const hasMoreBusinessTimeline = isBusinessTimelineGallery
-    && state.businessTimelineVisibleCount < templates.length;
-  els.browseMore.hidden = isCiPresentationGallery || !(
-    hasMoreBusinessCovers
-    || hasMoreBusinessTimeline
-    || (isCollapsedGallery && templates.length > 30)
-  );
+  const galleryKey = `${state.main}:${state.sub}`;
+  const galleryVisibleCount = state.galleryVisibleCounts[galleryKey] ?? 30;
+  const visibleTemplates = templates.slice(0, galleryVisibleCount);
+  els.browseMore.hidden = galleryVisibleCount >= templates.length;
 
   visibleTemplates.forEach((item) => {
     const card = document.createElement("button");
@@ -4128,7 +4412,7 @@ function renderGrid() {
     }
     els.grid.append(card);
   });
-  if (visibleTemplates.length === 0) {
+  if (visibleTemplates.length === 0 && state.query.trim()) {
     const empty = document.createElement("p");
     empty.className = "empty-state";
     empty.textContent = copy[state.lang].noResults;
@@ -4354,6 +4638,10 @@ function renderTemplateDetail(item) {
 
   const promptText = item.prompt;
   detail.querySelector(".template-back").addEventListener("click", () => {
+    if (browserHistory.ready && window.history.length > 1) {
+      window.history.back();
+      return;
+    }
     const returnPosition = state.galleryReturnPosition;
     transitionTo(() => {
       state.templatePreview = null;
@@ -4700,7 +4988,7 @@ function render() {
   renderSubMenu();
   els.page.dataset.view = state.view;
   if (state.view === "home") {
-    const hasArticlePreview = ["ai-presentation-prompt-guide", "mood-tone-creative-guide", "popular-color-combinations"]
+    const hasArticlePreview = ["style-keyword-universe-guide", "ai-prompts-fast-work-guide", "logo-ai-prompts-guide", "ai-presentation-prompt-guide", "mood-tone-creative-guide", "popular-color-combinations"]
       .includes(state.articlePreview);
     els.mainHome.hidden = hasArticlePreview;
     els.articleDetail.hidden = !hasArticlePreview;
@@ -4813,15 +5101,12 @@ els.search.addEventListener("input", (event) => {
 });
 
 els.browseMore.addEventListener("click", () => {
-  const isMadeWithUsGallery = state.main === "corporate" && state.sub === "madeWithUs";
-  const isBusinessInfographicGallery = state.main === "business" && state.sub === "infographic";
-  const isBusinessCoverGallery = state.main === "business" && state.sub === "cover";
-  const isBusinessTimelineGallery = state.main === "business" && state.sub === "timeline";
-  if (!isMadeWithUsGallery && !isBusinessInfographicGallery && !isBusinessCoverGallery && !isBusinessTimelineGallery) return;
-  if (isMadeWithUsGallery) state.madeWithUsExpanded = true;
-  if (isBusinessInfographicGallery) state.businessInfographicExpanded = true;
-  if (isBusinessCoverGallery) state.businessCoverVisibleCount += 30;
-  if (isBusinessTimelineGallery) state.businessTimelineVisibleCount += 30;
+  const galleryKey = `${state.main}:${state.sub}`;
+  const currentVisibleCount = state.galleryVisibleCounts[galleryKey] ?? 30;
+  state.galleryVisibleCounts = {
+    ...state.galleryVisibleCounts,
+    [galleryKey]: currentVisibleCount + 30,
+  };
   renderGrid();
 });
 
@@ -4830,6 +5115,72 @@ els.langButtons.forEach((button) => {
     transitionTo(() => {
       state.lang = button.dataset.lang;
     });
+  });
+});
+
+els.openStyleKeywordsGuide.addEventListener("click", () => {
+  const returnScrollY = window.scrollY;
+  transitionTo(() => {
+    state.main = "main";
+    state.view = "home";
+    state.articleReturnScrollY = returnScrollY;
+    state.articlePreview = "style-keyword-universe-guide";
+  }, { scrollTop: true });
+});
+
+els.openAiPromptsGuide.addEventListener("click", () => {
+  const returnScrollY = window.scrollY;
+  transitionTo(() => {
+    state.main = "main";
+    state.view = "home";
+    state.articleReturnScrollY = returnScrollY;
+    state.articlePreview = "ai-prompts-fast-work-guide";
+  }, { scrollTop: true });
+});
+
+els.openLogoAiPromptsGuide.addEventListener("click", () => {
+  const returnScrollY = window.scrollY;
+  transitionTo(() => {
+    state.main = "main";
+    state.view = "home";
+    state.articleReturnScrollY = returnScrollY;
+    state.articlePreview = "logo-ai-prompts-guide";
+  }, { scrollTop: true });
+});
+
+els.footerActions.forEach((button) => {
+  button.addEventListener("click", () => {
+    const target = button.dataset.footerTarget;
+    transitionTo(() => {
+      state.templatePreview = null;
+      state.logoPreview = null;
+      state.articlePreview = null;
+      state.query = "";
+      els.search.value = "";
+
+      if (target === "home") {
+        state.main = "main";
+        state.view = "home";
+        state.sub = firstSubFor("business");
+        return;
+      }
+
+      if (target === "corporate" || target === "business") {
+        state.main = target;
+        state.view = "browse";
+        state.sub = firstSubFor(target);
+        return;
+      }
+
+      const guideIds = {
+        "ai-guide": "ai-presentation-prompt-guide",
+        "mood-guide": "mood-tone-creative-guide",
+        "color-guide": "popular-color-combinations",
+      };
+      state.main = "main";
+      state.view = "home";
+      state.articlePreview = guideIds[target] ?? null;
+    }, { scrollTop: true });
   });
 });
 
@@ -4850,6 +5201,10 @@ els.backFromCollections.addEventListener("click", () => {
 });
 
 els.homeBack.addEventListener("click", () => {
+  if (browserHistory.ready && window.history.length > 1) {
+    window.history.back();
+    return;
+  }
   transitionTo(() => {
     state.main = "main";
     state.view = "home";
