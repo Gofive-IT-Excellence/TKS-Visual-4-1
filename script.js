@@ -4771,12 +4771,7 @@ function renderTemplateDownloadDetail(item) {
     item.id ? `preview-${item.id}` : "",
   ].filter(Boolean).join(" ");
   detail.innerHTML = `
-    <div class="logo-preview-toolbar">
-      <button class="back-button template-download-back" type="button">${
-        isPdfDocument
-          ? (state.lang === "th" ? "ย้อนกลับไปดูไฟล์ PDF ทั้งหมด" : "Back to all PDF files")
-          : (state.lang === "th" ? "ย้อนกลับไปดูภาพทั้งหมด" : "Back to all photos")
-      }</button>
+    <div class="logo-preview-toolbar pdf-only">
       <a class="download-button" href="${downloadHref}" download="${item.fileName}" aria-label="${
         state.lang === "th" ? `ดาวน์โหลด ${item.title}` : `Download ${item.title}`
       }">
@@ -4792,16 +4787,6 @@ function renderTemplateDownloadDetail(item) {
         : `<img src="${item.image}" alt="${item.title}" />`}
     </div>
   `;
-  detail.querySelector(".template-download-back").addEventListener("click", () => {
-    const returnPosition = state.galleryReturnPosition;
-    transitionTo(() => {
-      state.templatePreview = null;
-      if (returnPosition) {
-        state.main = returnPosition.main;
-        state.sub = returnPosition.sub;
-      }
-    }, { restoreGalleryPosition: returnPosition });
-  });
   appendRandomReviewGallery(detail, item);
   els.grid.append(detail);
 }
@@ -4942,10 +4927,7 @@ function renderLogoPreview(item) {
   const preview = document.createElement("article");
   preview.className = "logo-preview";
   preview.innerHTML = `
-    <div class="logo-preview-toolbar">
-      <button class="back-button logo-back" type="button">${
-        state.lang === "th" ? "ย้อนกลับไปดูโลโก้ทั้งหมด" : "Back to all logos"
-      }</button>
+    <div class="logo-preview-toolbar pdf-only">
       <button class="download-button" type="button" aria-label="${
         state.lang === "th" ? `ดาวน์โหลด ${item.title}` : `Download ${item.title}`
       }">
@@ -4957,16 +4939,6 @@ function renderLogoPreview(item) {
       <img src="${item.image}" alt="${item.title}" />
     </div>
   `;
-  preview.querySelector(".logo-back").addEventListener("click", () => {
-    const returnPosition = state.galleryReturnPosition;
-    transitionTo(() => {
-      state.logoPreview = null;
-      if (returnPosition) {
-        state.main = returnPosition.main;
-        state.sub = returnPosition.sub;
-      }
-    }, { restoreGalleryPosition: returnPosition });
-  });
   preview.querySelector(".download-button").addEventListener("click", (event) => {
     event.preventDefault();
     event.stopPropagation();

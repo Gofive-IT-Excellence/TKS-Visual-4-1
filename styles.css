@@ -2485,6 +2485,10 @@ button {
   margin-bottom: 22px;
 }
 
+.logo-preview-toolbar.pdf-only {
+  justify-content: flex-end;
+}
+
 .logo-back {
   margin: 0;
 }
@@ -3025,6 +3029,10 @@ button {
   .logo-preview-toolbar {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  .logo-preview-toolbar.pdf-only {
+    align-items: flex-end;
   }
 
   .logo-preview-stage {
